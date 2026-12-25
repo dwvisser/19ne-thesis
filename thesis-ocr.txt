@@ -1,0 +1,3444 @@
+Particle decay branching ratios for states of astrophysical importance in neon-19
+
+Visser, Dale William
+
+Particle Decay Branching Ratios for States of Astrophysical
+Importance in "Ne
+
+A Dissertation
+Presented to the Faculty of the Graduate School
+of
+Yale University
+1 Candidacy for the Degree of
+Doctor of Philosophy
+
+By
+Dale William Visser
+
+Dissertation Director: Peter D. Parker
+
+DECEMBER 2003
+
+
+© 2002, Dale William Visser. This work, orginally published as “Particle Decay
+Branching Ratios for States of Astrophysical Importance in Ne" is distributed
+under the terms of the Public Library of Science Open Access License version
+
+1.0b, a copy of which can be found at http:/ /www.publiclibraryofscience.org.
+This work is archived at arXiv.org (http://arxiv.org).
+
+
+ABSTRACT
+
+Particle Decay Branching Ratios for States of
+Astrophysical Importance in "Ne
+
+by Dale Wiliam Visser
+2003
+
+Reactions through resonances in “Ne are thought to be important participants in explosive
+stellar environments. In x-ray bursters, "O(a,y) has been suggested as a possible pathway out
+of the hotCNO “bottleneck” to processes that generate more energy. At the lower
+temperatures and densities in novae, in particular oxygen-neon novae, “F(p,y) and *F(p,a)
+play a role that is important in y-ray astronomy. The amount of "F remaining in a nova’s
+
+expanding envelope of ashes depends sensitively on the rates of these two reactions.
+
+It is difficult to directly measure astrophysical reaction rates, even at the relatively high energies
+of novae (~500 keV) and x-ray bursters (~1-2 MeV). For the reactions considered here, the
+participant nuclei are radioactive, creating more challenges. At the Waght Nuclear Structure
+Laboratory, indirect methods are employed for measuring astrophysical reaction rates. Nuclei
+are populated through alternate reactions, and the properties of their states ate measured. For
+this study, "Ne was populated via the "F(He,t) reaction with a 25 MeV *He beam incident on
+80 pig/cm* of CaF, deposited on 10 p1g/cm’ of carbon. A large area segmented silicon array,
+the Yale LampShade Array (YLSA), was assembled for the purpose of measuring proton- and
+a-decays from astrophysically relevant states in "Ne. The reaction rates are linearly dependent
+on the branching ratios to these channels. YLSA detected the decay particles at backward lab
+angles in coincidence with tritons at 8=0°. Angular distributions were fit to the coincidence
+
+data, and integrated in order to determine branching ratios to the proton and alpha channels.
+
+These results were compared to similar efforts to measure branching ratios using different
+reactions and techniques, and also to a previous (He,t) effort that used different instruments.
+In addition to standard statistical methods, a Bayesian technique was employed for averaging
+
+the data due to the physical constraints on allowed values.
+
+
+ACKNOWLEDGEMENTS
+
+I would like to thank many people, without whom this work would have been much more
+difficult. At the top of the list, of course, is Peter Parker. I cannot imagine having a more
+supportive or effective mentor. Beyond his extensive knowledge of the field, Peter’s great
+strength as an advisor is his ability to accommodate the different working styles of those he
+
+supervises. I believe this is something that cannot be taught.
+
+I am very grateful to the succession of post-doctoral researchers who have worked in our
+research group for all of their help and guidance. Ken Swartz eased my transition into the life
+of a graduate researcher. The focal plane detector works today largely because of his efforts.
+By creating Jam, he gave me the chance to feed the code-hacker monkey that lives on my back
+and do work important for our research at the same time. After he left to work in industry, he
+allowed me to appreciate what our west coast has to offer by hosting a couple of my vacations.
+William Bradfield-Handler arrived at Yale with a freshly minted Ph.D. from the U.K. He
+proceeded to kick-start the “coincidence project? and organized all the major hardware
+purchasing and design. He also made certain that we all had fun while we were doing our
+work. It is because of him that I learned how to get properly drunk and party all night (well,
+most of it, anyway) in Edinburgh. Jac Caggiano was Will’s successor, and was no less valuable
+in making sure that my experiment was pulled off successfully. He has definitely taught me
+patience in the face of electronics debugging, and also the importance of using appropriate
+tools for data analysis. Pl miss his ability to produce an appropriate quote from “The
+
+Simpsons” for any situation.
+
+Of course, I am indebted to all the graduate students who have worked with me. As Peter has
+often stated, we all teach each other as much as any faculty member. For that, and for their
+hard work on expenments (especially the night shifts), I am grateful to Alan Chen, Rachel
+Lewis and Anu Parikh. I don’t know what’s going to happen to the social life in the lab when
+
+Rachel leaves.
+
+The support staff of WNSL are invaluable. Thomas Barker, Richard Wagner and Craig Miller
+all created portions of the physical and electronic infrastructure of YLSA. Mary Anne Schulz,
+
+
+Karen Defelice and their assistants have made sure that work-related travel, purchasing and
+
+other day-to-day concems are taken care of smoothly and professionally.
+
+Dr. James Perlotto at the university health plan has been a very important person in my life
+here. When I arrived, I was in very poor health, with asthma that was out of control. Dr.
+Perlotto’s aggressive coordination of my health care is the reason I’m as healthy as I am today.
+
+He literally helped me survive graduate school.
+
+I am very lucky to have a family that has supported me all the way through this process. My
+Connecticut cousins, William Kraus, Lynne Yeannakis, James Kraus, Julie Kraus, Sylvia
+Sanders and Alice Hobolth (“Grammy”) have provided me with a family and support network
+in New Haven. Uncountable moral and financial support for my education has come from my
+parents, Howard and Georgia Visser, as well as from my uncle, Richard Hilliker. My sister,
+Heather, has been my good friend and my closest confidant throughout graduate school,
+despite our 800-mile separation. Finally, I am profoundly grateful to my grandfather, Fred
+Froman, whose generosity towards his grandchildren in his estate allowed me to pursue my
+education without ever having to worry about where the tuition money was gomg to come
+
+from.
+
+
+For nry grandfather, Fred Froman
+
+
+TABLE OF CONTENTS
+
+Acknowledgement s.....cssesssssssscsssssscscsensssscsssensssessessesssesssseessesssonsesssnsassnesersessessersacsuasnenasens iv
+Table of Contents.......... sovessesansasesasssnesssessnseoussuessscsssssussvsssvessesssessvensaneassesussessstscsanesarseseas 5
+List Of Figures ....sscssessrssssssesssesssnssssessesssenssssssssssscsssssssessesssessucsssessasessnsssessossatsssesssessseeesestarsenees 7
+List Of Tables ........ssescssssssssssssscsssessesrssssssssssenssssessensssocsscsessussossaesescasesessussseseesosaneesoseuenneavssssens 10
+Chapter 1: Introduction to Explosive Nucleosynthesis......sssssssesseresssescsseecansenrenss 11
+1.1. Stellar nucleosynthesis.....cesessssesssssssessessessssssssstsssesssescsseiesveaseceesensseessessessseeses wend
+1.2. White dwarves and 9Ovae .....scsesssssssersscerersssscesecsssscssssssesnsssssssssnseesvesrsessesocsorsnssersessnes 14
+1.3. Neutron stars and x-ray DUrsters ....essesssssssssseseessssscsnssssssesssscassseeseresvessssseereesnessves 16
+Chapter 2: Present Status of "Ne’s Role in Nuclear Astrophysics... 18
+2.1. Nuclear burning through resonance.....sssscsscsesssessseesssessscessecesseesseseseseseessnsssesssesaees 18
+2.2. Production of F in Novae wssssscscsssssssssssseesesesssesssnssssssuunanpananasesseccessessesssentcevannestesss 21
+2.2.1. Sensitivity to resonances i NE w.sccsescsssssssesecssssssssrssssssssessssssrsnanesneessestee 21
+2.2.2. Proton resomances in Ne erecsssvesseesscssscsssssesssssssssessesssssessensessessscsssssssssessessesseceet 22
+2.3. Breakout from HotCNO via PO (tg) essssssssssssccsssssssssssssssssssssesesseesssssessessessseatees 25
+2.4, SUIMMALY vssessssccecssecesssesnesereessssassssesaeesnsencessessessessasssesscssasssessesssnsessersseussesssassseessessneneesassees 2/7
+Chapter 3: Experimental Setup for "FCHe,t)}Ne(x,)Xo.--ssssscssssescesssssssessnsssrerseeseeeees 29
+3.1. The Experiment......ssssessssesssssssrerssetesseatssnsersssssnsesesersssecnssseecsnsorsessacsnscansessscssesennesneenessen 29
+3.2. ACCElEratOr ....ssecesessesescnsaesssessessesssessssscssssesassssessaecansnsesssssassnsssacsssoesseesensenssecessessnssnnsecsnes 29
+3.3. Enge Split-Pole Spectrograph ......cssessssssessesssssseresssasssssnsssssesessasssssssssesssesssssinsseerscenes 30
+3.4. Focal Plane Detect0or.....ccssssesssseseoresscseecnsecsessnnessecssesssee sesceascenecevassascansres 32
+3.5. Yale Lamp Shade Array... sassasscussssescsssstscsoessanssusscsnesssneneseeseesssecensenes 35
+3.6. Protection OF YLSA .vcssssssscsessssesscvessessesseesnscteseesenvecssersees sesesavensess 40
+3.6.1. Bear Scatter ....cccsscssscscsssssesssssssssesssssssesssssssessnseseavsensesssvscnssssnseessetseesanesenseeeesenes 40
+3.6.2. ELeCtroms ..sesesecessseesvsssessvecsecssesssssassesssseassnsceasescessscssessesseesecseessossessaesssesanenatsansensencess 41
+3.7. Data ACQUISITION .....csssecsssscsessrsesosscusvecssssnsereseseseessnsseeessestes sesesscesesenseeses 41
+3.7.1. Signal Processing .....sessssesesesesssssssessssessersscesssnsssnssssssssssseressassssssssacesssesensensectees 41
+3.7.2. Conversion and Data Processing ....ssssssssssssssssssssssececsesssssesssesnesessanssaressses 42
+3.8. The four data S€ts.....sssesssesssscsssssssssssssssesenssssenssesessseneese sesesseusseasssnssevasenesesoees 43
+Chapter 4: Results and Amalysis ......ssssssssssssssesssscsssccsssssssssececssssssscesessacsensecasseneessanssessaets 45
+4.1. YLSA Efficiency... ssssssessssssssssssssesssssessnsnesserseensssuosessessrsecnscsnessessevesueersssssessesseeenesaserss 45
+4.2. Particle ID sassgusensssssscnsscenssusencsussussoasssusvsensssesecssneauseaessoetans 45
+4,3. Kinematic Selection Of Decays ..sssesscssssssecnescnssnssscssssseestsesassenesvsssnessusssaeceneceeneseseaes 47
+4.4, Extraction Of Branching Ratios... ssssssssssssssersssessesssssssssssssessssesssssssscsasecussessmssaneessee 50
+4.4.1. Angular Distribution Theory......esssssssssssccnssseessensesssssssesessssessnsecsstsnsanessoens 50
+4.4.2, Anpular distribution fitting... essssscsessseescscasessescneescneecsseassssesseseceesasesanccueeenes 52
+4.5. Branching ratios above the a-threshold (E,=3.529 MeV)... sesenseacatsnssseacsucsesscneasenss 53
+4.5.1. E= 4.379 MEV ..ccsssesssssssesssesssseesressesessvsescesnesssscensesceesonscnsesusessessecssessnesnrsaneetensaess 53
+4.5.2. E,=4,549 MEV unessssssssasessnessnnsssnesssssnesssvessnacenstensossnecsevanssssecssssressnsessnesesonssenessnesonss 54
+4.5.3. E, = 4.600 MeV and 4.635 MeV see 56
+4.5.4, E=4,.712 MEV cresssssssae - sansttsstnssstestsnsesseseesvneeeetseat 57
+4.5.5. E=5.092 MeV ....sescssscssssssmscsssssssssescarsansecsscssessssssssoessavsesanessassaessnnsssenesanessnevensesses 58
+4.6. Branching ratios above the proton threshold (E,=6.411 MeV)... ssssssssesssees 59
+5
+
+
+4.6.1. E,=6.742 MEV qn. scsssscssscccrsssesessseseessenssessssnsareeceseneeeses sesseeevenstesuseveseessones 59
+
+4.6.2, E=6.861 MOV csscosssscssssssnssssnssssssssssssssassscesssseesnessnersansctenenassesnesesnstee 61
+4,6.3. E= 7.070 MEV ..ccssssssssssssecsrsscssssssseesssscsssssssssssssscsesssssssssnsenseesssvsssnsssersssnscseresorenss 62
+4.6.4. EL =7.500 MeV ..ncsssssssssssssssessrsrssssossscersssnssssossnsssseacssnsessessnssesssssesseressearsnsenereastsees 63
+Chapter 5: Discussion and Conclusions .cssssssssssssseessesssssssessesssissessassssessscssonssneees 66
+5.1. Comparison to prior reSullts....c.ccsssesesssssessssssssssnsssesacessscssssssesssesssessscranassnasesessneesees 66
+5.1.1. The standard approach... cssssssscssssecccsecsecssnscoeecssessenserneersneceneensesesnscssensssests 66
+5.1.2. An alternative Bayesian approach .......ssessssessssesssonsesssessenerscsesssneessnssctepeetsanes 67
+5.1.3. Application of the Bayesian approach... ssssssevessesssssessssessesssessnseseersees 70
+5.1.4. DASCUSSION ..scesssesssesssessssssccsscssesssessvssenessuvsccesesseessessveesavessvesoneenoressorssennvssansessessees 72
+5.2. Future Directions ...sesessssssssssssssssssesessnsssessssssnssssssensssseessnsssseesoessasseeersssnsanesenssaesssssessees 78
+Appendix A: Monte Carlo Algorithm for Determining EfACIency....sesscsessereneees 80
+Appendix B: Mathematica fitting example: W(®) for To/T of E.=4.600 MeV......82
+Bibliography......cccccec ccc cc eee ee cece t eee tenner eee n ence eee nate nee b eres eat eed 85
+6
+
+
+LIST OF FIGURES
+
+Number Page
+
+Figure 1: Flow diagram for the CNO cycles. Purple boxes represent the valley of B-stability.
+CNO-I is the dominant cycle, while the other numbered CNO cycles are additional
+side cycles through which processing may occur. Hot CNO is a process that produces
+energy at a greater rate at higher temperatures away from the valley of B-stability. The
+rate of energy generation in hot CNO reaches its maximum at approximately 100 MK
+at which point it is limited by the waiting points [Wiescher, Gérres et al. 1999]. .......... 12
+
+Figure 2: Ne level diagram. The spins and parities, where known, are given in parentheses
+after the level excitations. The orbital angular momenta for °O,. +a are given below
+the proton threshold. Above the proton threshold, the orbital angular momenta are for
+
+"Ftp. sesseeseseesouenenscsessssuvanesosssessussnsseseseracsusenssueessssuconssussnesuessecenancsusscesassvssesseusenesneacsssssseesssnsoanentennen 23
+Figure 3: Layout of the Wright Nuclear Structure Lab... scsssssssssssssssnrssssseesssnseeseseansneerssesesee 30
+Figure 4: Enge split-pole spectrograph at zero degrees with the scattering chamber and YLSA
+sChematically SHOWN. ..sscssssssssssesssessssssessssrsssseessssssssssessnssssessssssssesestssssnsessssonsssseeeuesesseseesenseenseneenens 31
+Figure 5: Side view of focal plane detector. ....csssessssescsersssssssesssssanseresssessesneecsseessnesaussssnsessesssessncensetes 33
+
+Figure 6: Top view of focal plane detector. The arrows schematically illustrate a the possible
+trajectories for projectiles from a certain reaction channel, if the front wire not
+
+positioned at the focal plane. §4.2 discusses how corrections may be made... 34
+Figure 7: A segment of YLSA. The length dimensions are given in cm. There are actually 1-
+MM Paps EtWEEN SLLIPS. .....csscssessecsssersesenssnsssesssssssnnnsersssessseussnesssuserssssseneessecsanseneesuatesesnsesscnseseeneee 36
+Figure 8: CAD design of YLSA frame with detectors mOunted.......ssessessetsarssesssessensosessssessnsees 37
+
+Figure 9: Protective measures in the scattering chamber to prevent charging of exposed
+insulator on YLSA by electrons. The tuning collimators rotated out of the way after
+tuning the beam. +500 volts were applied to the target ladder, shield and mount
+whenever beam was present. Note the orientation of the segments in the blowup.......38
+
+Figure 10: A Monte Carlo simulation of the solid angle of YLSA. 10° events were generated
+isotropically in the lab frame, and events which intersected YLSA were counted as hits.
+There is significant overlap in 8 between adjacent strips. ... 39
+
+Figure 11: Schematic view of electronics used in the experiment. Amplifiers are shown as
+triangles, with pre-amps designated by ‘Pre’, shaping amps designated by a Gaussian
+pulse and sum amps designated by ‘1? Or ‘Sum’.......ssssssscsssnsessseessssvesssssneessevensnseesenssesseseeeees 44
+
+Figure 12: Particle identification in the focal plane detector showing tnton gates. The top panel
+shows energy detected in the scintillator vs. position along the focal plane, gated on
+AE vs. Bp. The vertical axis of the bottom panel shows energy loss in the isobutane
+gas. The AE vs. Bp plot has been gated on E vs. Bp. The horizontal bands in the
+bottom pane are due to hardware gates in the trigger electronics. ........... 46
+
+Figure 13: “Theta” parameter vs. focal plane position before and after correcting for
+aberrations in the spectrograph focusing. “Theta” is essentially a difference between
+position measured at the rear wire and position measured at the front wire 47
+
+Figure 14: Kinematic selection of the decay channels out of Ne. The 2D plot is of events
+gated on the time peak in Figure 15. Candidate events for o-decay to the ground state
+
+7
+
+
+of °© are outlined in blue in the lower panel and plotted in blue in the upper panel,
+while candidates for p-decay to the ground state of °F are indicated similarly with
+green. The top pane shows all tritons in black, giving a spectrum of excited states in
+"Ne, starting with the strongest peak on the right being the ground state and
+increasing in excitation with decreasing channel number. One "N state, Le.
+°C?He,t)"N (p)”"C, is the strongest contaminant and is circled in black in the lower
+panel. (Data from 1° July un.) wn sssssssesscssesssssesesssnssessvesssnscssssssesssossssasssnssesersssnsensssenssaneeers 49
+Figure 15: Time spectrum, summed from all channels in YLSA. The black spectrum is plotted
+for all “Ne events, and the blue spectrum is plotted for all kinematically selected
+candidate events for ““F,.. (Data from 1° July run.) csssssssssssessnsssecesasesesnsseenssssesesseesensssseen 50
+Figure 16: The E,=4.549 MeV confidence regions for the fit parameters. The best fit
+coordinates are marked by the cross. The mner and outer contours are the boundaries
+for the 68.27% and 90% confidence levels, respectively. Most of the area inside the
+contours lies inside the physical region fOr py ja. sssescsesssssesersessssessneereeessenesssseessseesssesserecsarersanesss 55
+Figure 17: The E,=4.600 MeV confidence regions for the fit parameters. The best fit
+coordinates are marked by the cross. The inner and outer contours are the boundaries
+for the 68.27% and 90% confidence levels, respectively....csscsseesssesssesssmsrsestsrssnessssessees 56
+Figure 18: The E,=4.712 MeV confidence regions for the fit parameters. The best-fit
+coordinates are marked by the cross. The inner and outer contours are the boundaries
+for the 68.27% and 90% confidence levels, respectively......cccssesssessnecssnssenseeessseesenecsssees 57
+Figure 19: The E,=5.092 MeV confidence regions for the fit parameters. ‘The best-fit
+coordinates are marked by the cross. The inner and outer contours are the boundaries
+
+for the 68.27% and 90% confidence levels, respeCtively......sssccssesssneesssnersseesssnnessnseessseee 58
+Figure 20: Angular distributions of decay a's below the proton threshold. The blue curves are
+Fits CO EQUATION (4.2). ..cessessssecssssssecsesssesssssssssssessnssesesssssssssssusssesssesssessnsssesessenscsstssesesonsenssenessssnunsnsesaes 59
+
+Figure 21: The E,=6.742 MeV confidence regions for the fit parameters, Circles mark the best-
+fit coordinates. The inner and outer contours are the boundaries for the 68.27% and
+90% confidence levels, respectively. (a) The left panel shows the initial fit, which
+resulted in a non-physical value for p,/.. The physically allowed values are below and to
+the left of the lines. (b) The right panel shows the confidence regions obtained by not
+AN OWING Py p7°O.5. .oeersessssersessesseeessensnsessesssssssessnessnesnnsensssssssessonsensssteneesnseonesersnseessersnerseceneronsseusesnessnss 60
+Figure 22: The E,=6.861 MeV confidence regions for the fit parameters. The best fit
+coordinates are marked by the cross. The inner and outer contours are the boundaries
+for the 68.27% and 90% confidence levels, respectively....sssssessssessecssussrserenssesensssessessnes 61
+Figure 23: The E,.=7.070 MeV confidence regions for the fit parameters. The best fit
+coordinates are marked by the smallest ellipse. The larger contours are the boundaries
+for the 68.27% and 90% confidence regions. ...ssssosecsssersssessecerasssascssnnsersersesneersesesenseensseensnees 62
+Figure 24: The E,=7.500 MeV confidence regions for the parameters of the fit to the proton
+decay data. Each plot is a projection taken at the best fit value for the missing 3°
+parameter. The best fit coordinates are marked by the cross. The inner and outer
+contours are the boundaries for the 68.27% and 90% confidence levels, respectively. 64
+Figure 25: The E.=7.500 MeV confidence regions for the parameters of the fit to the alpha
+decay data. Each plot is a projection taken at the best fit value for the missing 3”
+parameter. The best fit coordinates are marked by the small central ellipses. The inner
+and outer large contours mark the boundaries for the 68.27% and 90% confidence
+levels, respectively. ...cssssessesessscsessssssesssssescsssesssoesssnscesssssesnssssnessesssesnsssssuesseneesssnseegsaneesserengey .64
+
+8
+
+
+Figure 26: Measured decay angular distributions above the proton threshold. Red curves are
+fits for @ decays, and violet curves are fits for proton decays. All curves are fits
+assuming a certain spin and parity, except for the curves for E.=7500 keV, which are
+simple fits to Legendre polynomials. ......escssssssecsssecrsrssssssesesseesnseessssoneecsessenscnssesssusesanscsesaseseey 65
+
+Figure 27: Bayesian posterior probability distributions calculated from the data i in 1 Table 8 using
+formula (5.10). The distnbutions are normalized so that each sums to unity. If one
+accepts a Bayesian interpretation as valid, 1.e., that measurement results make a
+statement about the likelihood of the actual value of a measured quantity, then the
+results of the procedure described in these sections give these probability distributions
+for the values of the branching ratios. ..cscsssssscssescusereesssesesessesssneesscensenecanecsasenetsecsnessssaneeenacs 71
+
+Figure 28: The "O(G,¥) reaction rate calculated from the averages reported in Table 9. The
+90% upper limit of Davids et al. for the E,=4.033 MeV state is plotted [Davids, van
+den Berg et al. 2003]. The I’, used in the calculation come from the same papet.......... 74
+
+Figure 29: Effect of the new measurements on the "O(@,¥) reaction rate uncertainty. The top
+and bottom dashed curves represent the uncertainty in the reaction rate as calculated
+before incorporating the present measurements. The middle solid curve is the ratio of
+the reaction rate shown in Figure 28 with the older rate. The top and bottom curves
+
+represent on#/y the uncertainties in the reaction rates due to the error bars for T od V. sesso 74
+Figure 30: The calculated “F(p,y) reaction See the discussion for the details on the properties
+used for the Calculation... esssssescsessesseseesnessssnscsescecssssecesensessessenssnascsssenecssenessceeessessaneanecsceneceesaas 75
+
+Figure 31: Effect of the new measurement on a the | "F(p,y) reaction rate uncertainty. The top
+and bottom dashed curves represent the uncertainty in the reaction rate as calculated
+before incorporating the present measurements. The middle solid curve is the ratio of
+the reaction rate shown in Figure 30 with the older rate. The top and bottom curves
+
+represent on/y the uncertainties in the reaction rates dye to the error bars for T/T ssvssssss 76
+Figure 32: The calculated “F(p,a) reaction See the discussion for the details on the properties
+used for the Calculation. ......cssssssscssesssssessssssesssssssesssessnseesssnessesessessseeseessaeessussssessaesssessnosessnesss 76
+
+Figure 33: Effect of the new measurement on the “F(p,7) reaction rate uncertainty. The top
+and bottom dashed curves represent the uncertainty in the reaction rate as calculated
+before incorporating the present measurements. The middle solid curve 1s the ratio of
+the reaction rate shown in Figure 31 with the older rate. The top and bottom curves
+
+represent on/y the uncertainties in the reaction rates due fo the error bars for T6[V. sssso0v0 77
+
+
+LIST OF TABLES
+
+Number Page
+
+Table 1: Radioisotopes thought to be capable of generating astronomically observable y-rays in
+NOVA EXPIOSIONS. vsessssssesssrssesssessesseesenssenssesssesssssecessesseesasesccsscenecssesssvenssanesisssseisennseresosesnsaseesennsnes 15
+Table 2: Previously determined parameters of “F+p resonances. Except where noted, all
+branching ratios are from measurements by Utku et al. [Utku, Ross et al. 1998] ........... 24
+Table 3: Properties of *F+p resonances inferred from mirror assignments with states in "Ne.
+Assuming 67("Ne)=62("F), T,(°Ne)=T,C%F) and 6 =0.1(0.01) for even(odd) parity
+
+states. [Utku, Ross et al. 1998] .......ssesssesssssecsessssesssssseessussssserssnssssssnsesnuesaresoneesssarsssaeesssovsssovensessens 25
+Table 4: Previous expenmentally determined a-branching ratios for states in the Gamow
+TAN QC. ssecsereseserecsnsnceneessencsnennscaenseasussscnessostesnessessenecsesenseuesuesovensersetsnsensausorstssavenenerserovaeveresesaseteesess 28
+Table 5: Summary of experimental runs. See §3.8 for an explanation of the 4 COLUMN. ....sessees 43
+
+Table 6: Results of fitting to the decay angular distnbution data for E,=7500 keV. The
+asymmetric error bars on fit parameters were made symmetric by setting them to the
+larger of the upper and lower error bars in order to calculate the uncertainty in the
+branching £atis. ...ssssscssossssesssesnsesesssessessessersssecsnscesseserssesssucsssssssseersscessssssvecssssesvsssavecssssenessanessnersvecsnes 63
+
+Table 7: Summary of branching ratio measurement results. The error bars give the limits of
+68.27% (16) confidence intervals. Above the proton threshold (E,=6.411 MeV) the
+quoted resonance energies are proton resonance energies. The 659 keV proton
+resonance branching ratio comes from a simultaneous fit of proton and a-decays
+subject to Dg tL AL. casseesesssssessseceeeesesetsmsnsessassssssessencesseccecassessasesssencescessesssscaseeteseessesenscesssesssanaases 65
+
+Table 8: Measured values for branching ratios in "Ne. States where only limits have been
+measured are ignored. The values in the last column are the presently measured values
+listed in Table 7. Table 2 and Table 4 give more detailed information about the sources
+of the results in the other columns. Results that have error bars implying greater than
+5% probability les outside the physical region are highlighted 1n red... esssssssesseessseeees 67
+
+Table 9: Results of averaging the data in Table 8.The 3% column gives the result of the
+standard least-squares method of averaging, with the y’ statistic in the next column.
+The tail probability for the x” distribution is given in the 5” column. The value inferred
+using the Bayesian method described in this chapter is also given along with the
+probability that all the given measurements have underestimated error bars...ssecereness 72
+
+10
+
+
+Chapter 1?
+
+Chapter 1: Introduction to Explosive Nucleosynthesis
+
+1.1. Stellar nucleosynthesis
+
+“..4 Star is a gravitationally controlled thermonuckar reactor in the sky.”
+
+-Claus Rolfs ¢ Wilkam Rodney[Rolfs and Rodney 1988]
+
+Many astrophysical phenomena require detailed knowledge of nuclear reactions for adequate
+explanation. For example, it is well known that the sun, the source of nearly all the energy
+which fuels our society, is itself fueled by the fusing of hydrogen into helium. Observations of
+solar neutrinos at Kamioka, Japan [Fukuda, Fukuda et al. 2001] and in Sudbury, Ontario,
+Canada {Ahmad, Allen et al. 2001] have confirmed this fact beautifully.
+
+Balancing gravitational pressure with radiative pressure produced by the heating of their
+interiors by nuclear reactions stabilizes stars like our sun. Put another way, the stellar matter
+(mostly hydrogen) 1s squeezed to such high temperatures (average energy) and densities that
+nuclei are able to overcome their electrostatic repulsion and fuse with one another. The most
+
+typical pathway for this is called the pp-I chain:
+
+P(p,e"v)d(p, 7)’ He( "He, 2p)*He
+
+1.1
+Net result: 4'H > *He+2e* +2v+26.73 MeV On)
+
+In our sun, two other sequences, the pp-II and pp-III chains, are responsible for another 14%
+of the fusions. The amounts of energy lost to the neutrinos, which escape without interacting,
+
+differ slightly among the chains.
+
+11
+
+
+——+ CNO I
+
+—+» CNOIV Ne
+—_——p» Hot CNO E
+
+O
+
+Figure 1: Flow diagram for the CNO cycles. Purple boxes represent
+the vailey of B-stability. CNO-I is the dominant cycle, while the
+other numbered CNO cycles are additional side cycles through
+which processing may occur. Hot CNO is a process that produces
+energy at a greater rate at higher temperatures away from the valley
+
+of P-stability. The rate of energy generation in hot CNO teaches its
+maximum at approximately 100 MK at which point it is limited by
+the waiting points [Wiescher, Gorres et al. 1999].
+
+A second important fusion process is buming through the CNO cycles. This process catalyzes
+the fusion using existing stable carbon and nitrogen in the star. Mostly, it burns through the
+CNO-I cycle:
+
+"Cp. yy N(eV)PC(p,y)"N(p, 7) Oe*vYPN(p,a)7C. (1.2)
+
+At low temperatures and densities (IT < 50 MK, p<100 g/cm”), the rate of this cycle is limited
+
+by the “N(p,y) reaction [Wiescher, Gérres et al. 1999]. For approximately one cycle in 1000,
+*N captures a proton instead cycling back to “C in the CNO-II cycle:
+
+“N(p.x)O(e*v)°N(p, y)°O(p, y)" F(e*v)"O(p,a)"*N. (1.3)
+
+12
+
+
+There is some additional leakage out of CNO-II to the nucleus F via the CNO-III cycle:
+"O(n. yy Fev)" O(p, ayn. (1.4)
+
+For about one cycle in 150, the “© may capture a proton instead. If the resulting F cycles
+back to '"O via (p,q), this is called the CNO-IV cycle. Alternatively, the "F may capture a
+proton into “Ne upon which protons may be converted into alphas by the faster Ne-Na cycle.
+The ratio of the "F(p,y) rate to the "F (p,q) rate is small and very uncertain [Wiescher, Gérres
+
+et al. 1999].
+
+At high enough temperatures (e.g. 150 MK at densities of 100 g-cm™), the CNO cycles are
+turned into the “hotCNO” cycle. In the hotCNO cycle, proton capture proceeds to the dap
+line [Wiescher, Gorres et al. 1999]:
+
+1:°C(p, yy? N(p,y)“O(e*v) 4 N(p, 7)? O(e*v) PN(p, a)?C
+
+1.5
+I :"O(p, yy" F(p, 7)" Ne(e"v) "Fp, a)O u)
+
+The hotCNO cycle is the primary energy generation process in novae. Note that the rate at
+which this cycle operates is limited by the B*-lifetimes of the “O (t=1.70 minutes) and “O
+(t=2.94 minutes) nuclei. These lifetimes, unlike the capture reaction rates, are independent of
+temperature. Any point in a nuclear burning process where B-decay is the dominant path is
+called a “waiting point”. The waiting point nuclei “O, °O and “F shown in (1.2), (1.3), (1.4)
+
+and (1.5) may have important roles in explosive nucleosynthesis. We will focus on the latter
+
+two: °O and “FE.
+
+One proposed alternative path to the A>18 region is the alpha-capture reaction on °O. One
+of the purposes of the measurement described in this document is to constrain the possible
+values for this reaction rate. The rate of ““F(p,q) is one factor determining the temperatures
+and densities at which the hotCNO cycle may operate. In novae, proton-induced reactions on
+
+'*F play an astronomically observable role described in more detail below [Wiescher, Gérres et
+
+al. 1999].
+
+13
+
+
+1.2. White dwarves and novae
+
+‘White dwarf matter is so highly compressed that a bowling ball filled nith the stuff would tip
+
+?
+
+the scales at over a thousand tons—about the weight of a small ocean liner.’ —Laurence A.
+Marschall (Marschall 1988]
+
+In normal stars, the relationship between pressure, density and temperature is well-described
+by the ideal gas law[Rolfs and Rodney 1988]. This relationship holds as long as nuclear fuel
+remains to provide heat and energy. Once the fuel runs out, however, the star no longer is
+
+able to support itself, and its material then collapses.
+
+Chandrasekhar showed that if the remaining mass is less than 1.4 solar masses, the object may
+be supported from further collapse by electrons behaving as a Fermi gas [Chandrasekhar
+1939]. The electrons in a star are the most numerous particles, especially in a white dwarf.
+White dwarves are primarily ashes from the later stages of nuclear burning, such as carbon,
+
+oxygen, neon and magnesium.
+
+As fermions, electrons are governed by the Pauli exclusion principle, which says that no two
+identical fermions may inhabit the same quantum state. In a white dwarf, the electrons have
+filled up all available quantum states up to the Fermi energy. A solar-mass white dwarf has a
+radius of approximately 8000 km (only slightly larger than the earth), making these objects very
+dense (~10° g-cm”) [Rolfs and Rodney 1988].
+
+When it is in a close binary system with an actively burning star, the dwarfs strong
+gravitational field will gradually pull material onto its surface from the less dense star. The
+falling matter also heats up the surface with the kinetic energy it gains. A normal star would
+expand as it heats up, lowering the density. The degeneracy (.e., 7/7 <<J) of the white dwarf
+[Pathria 1996] prevents this, however. Thermonuclear runaway may occur if the temperature
+dependence of nuclear energy generation exceeds the temperature dependence of energy loss
+
+through cooling [Wiescher, Gérres et al. 1999].
+
+dé
+>
+
+dE | AE noo
+aT
+
+aT
+
+(1.6)
+
+14
+
+
+Penodically, the heating will bring the surface material to a sufficient temperature for explosive
+nuclear buming to occur, that is, condition (1.6) is satisfied. (If the mass accretion 1s fast
+enough, such as with a red piant partner, the explosion may be violent enough to completely
+
+disperse the dwarf. These events are known as Type Ia supernovae [Rolfs and Rodney 1988].)
+
+The burning layers generate energy at such a large rate that they expand rapidly, i.e., the surface
+layers are not degenerate like the bulk of the white dwarf. The burning continues as long the
+expansion hasn’t reduced the temperature and density too far. The peak of visible light
+observed by astronomers actually occurs during this expansion and cooling phase, because the
+luminosity of a radiating object is proportional to its surface area. Of particular interest in this
+
+study ts the gamma-ray flux potentially observable from such objects.
+
+Table 1: Radioisotopes thought to be capable of generating
+astronomucally observable y-rays in nova explosions.
+
+Radioisotope y-ray energy (keV) Lifetime
+
+er 511. 158 min
+Na 1275 3.75 yr
+ZAI 1809 1.04 Myr
+
+Table 1 shows the proton-rich radioactive nuclei that may contribute significantly to
+observable y-rays from novae [Hernanz, José et al. 1999}. Any left over nuclei on the proton
+nich side of the valley of B-stability may be sources of 511-keV y-radiation, but “"F and “Na are
+thought to dominate the 511-keV flux. The waiting point nucleus, ”N, has a lifetime so short
+that it has mostly decayed before the expanding matter becomes transparent to the y-rays. The
+“Na is present only in oxygen-neon novae and its long lifetime relative to “F makes its 511-
+keV emission weaker; however it’s daughter, “Ne, emits a unique 1275-keV y-ray which may
+eventually be observable [Clayton and Hoyle 1974]. "F, which decays directly to the ground
+state of “O, has a 2.5-hour lifetime, allowing it to be strongly observable if it is produced in
+
+sufficient quantities. The effect of '*F+p resonances in Ne on “F production in novae is one
+
+of the subjects of this thesis.
+
+15
+
+
+1.3. Neutron stars and x-ray bursters
+
+“If our bodies were packed as sokidly as the atomic nucle they contain, our masses would
+increase by ten trillion times, and each of us would have more mass than Mount Everest.’—
+D. Goldsmith € N. Cohen [Goldsmith and Cohen 19917]
+
+If the remnant of stellar collapse has a mass greater that the Chandrasekhar limit of 1.4 My...
+the degeneracy pressure from the electrons is not sufficient to prevent further gravitational
+collapse. Collapse resumes until a density of approximately 10” ecm” is reached, at which
+point the electrons and nuclei are packed so closely and collide so frequently that the electrons
+fuse with protons and “neutronize” the matter. For stellar masses in the range 1.4
+
+Moone M.<1.8 M,,),,. the remnant at roughly nuclear density is held from further collapse by
+
+solar?
+
+neutron degeneracy pressure. If the mass exceeds 1.8 M.,,,., however, this neutron degeneracy
+
+solac?
+
+is insufficient to prevent the star from collapsing into a black hole.{Rolfs and Rodney 1988]
+
+In the collapse of a pre-supernova star (with r * 1.5:10° km and a rotational peniod of = 30
+days) to a neutron star (with r ~ 150 km), the conservation of angular momentum leaves the
+remnant with a period of only = 30 msec. (If the neutron star is accreting matenal from a
+companion, it may be further spun up by the additional angular momentum gained with the in-
+falling material.) These rapidly spinning neutron stars are observed as pulsars in the visible
+
+and/or radio wavelengths. A famous example is the pulsar at the center of the Crab Nebula
+(SN1054), which pulses at 30 Hz in both radio and visible light.
+
+The large amount of energy imparted to the in-falling material by the strong gravitational field
+also causes x-ray emission. Many point sources of x-rays in the spiral arms of our galaxy are
+thought to be neutron stars. Neutron stars in close binary systems may occasionally be sites for
+thermonuclear explosions similar in principle to novae. These explosions are thought to be
+what we observe as “x-ray bursters”. Astronomers observe sudden (® 1 sec) increases by an
+order of magnitude or more in x-ray intensity, which take seconds or minutes to decay back
+
+down to normal levels.
+
+The gravitational field of a neutron star is thought to be too strong for x-ray bursters to enrich
+the interstellar medium with their ashes. Astrophysicists are, however, interested in being able
+
+to accurately model the observable properties of x-ray bursters, such as the observed x-ray flux
+
+16
+
+Reproduced with permission of the copyright owner. Further reproduction prohibited without permission.
+as a function of time. The risetime and peak luminosity of the light curve are dependent on
+the energy generation in the x-ray burster, which is dependent in large part on nuclear
+reactions. Energy generation is limited to approximately 10'* erg-g':s* in the CNO cycles by
+waiting point nuclei, independent of temperature. In order for the observed luminosities to be
+reproduced, greater amounts of energy are needed. One possible path to greater energy
+
+generation is “breakout” through °O(a,y) [Wiescher, Gérres et al. 1999].
+
+The purpose, then, of the measurement made in this thesis, 1s to better understand the reaction
+rates of “O(a.y), “F(p,y) and “F(p,a). The next chapter will introduce the mathematical
+formalism for calculating the dependencies of these reaction rates on the properties of isolated,
+marrow resonances in "Ne. Then it will review the recent literature to give the latest
+information on the known or calculated resonance properties. The rest of the chapters will be
+devoted to describing the expenments which we have recently carned out and their results,
+
+and to interpreting those results.
+
+17
+
+
+Chapter 2
+
+Chapter 2: Present Status of '’Ne’s Role in Nuclear Astrophysics
+
+2.1. Nuclear burning through resonances
+The general expression for a reaction rate per particle pair in a stellar environment 1s [Rolfs
+
+and Rodney 1988}:
+
+(ov) = [, ¢@yvo(w)av (2.1)
+
+where ¥ is the relative velocity of the particle pair, o(v) is the velocity dependent cross-section
+
+for the reaction, and @(¥) is the velocity distribution of the particles.
+
+Consider a nuclear reacton, /+a—>F+b, where / and F are the initial and final “heavy
+nucleus”, while @ and 6 are the incoming and outgoing particles, which here may be @’s, p’s or
+
+ys. The total reaction rate is:
+r=N,N, (ov) (2.2)
+where the abundances of the two types of particles are denoted N; and Np.
+
+The lifetime of / in the buming environment due to the given reaction ts:
+
+t,(A)=
+
+N (ov) (2.3)
+
+At high enough temperatures, both the reaction and its inverse may occur, /+a@>F+b. The
+convention here is that the forward reaction, /+a—>F +8, is the exothermic reaction. The net
+
+energy generation, usually expressed in erg g's, is then:
+
+18
+
+
+Ena = Eig F Eps, = (7, 7 ry )O/p (2.4)
+
+In equation (2.4), Q is the energy liberated in the forward reaction m ergs, and p is the
+
+density in gem”.
+
+For the temperatures and densities of interest here, we will assume that isolated and narrow
+
+resonances dominate the reaction rate (which 1s not always true, see §5.1.4). Formally, this
+
+means [<£,, where Ep is the resonance energy and I is its width. For a Maxwell-
+
+Boltzmann velocity distribution, the narrow-resonance reaction rate per pair 1s expressed,
+
+using equation (2.1):
+
+3)" 1 E
+
+ov)=|—| ——;E exp( -Z# Opp (di (2.5)
+( ) (+) (ary R kT {, Bik
+
+In equation (2.5), 7 is the temperature, = ,m, /(m, +m,) is the reduced mass of the
+
+interacting nuclei, and Op, is the Breit-Wigner expression for the energy dependent cross
+
+section through a resonance. Substituting the Breit-Wigner expression into (2.5), we obtain:
+
+2 \ E
+(or) (24) i’ (a7), exp{ - 78 | f (2.6)
+where:
+2/ +1
+= 1+6
+= 7 a1)(2s,a ee)
+(2.7)
+= ry,
+yey
+
+The factor, f, is an electron screening factor and reflects the enhancement of the rate by the
+Coulomb potential. It can be calculated using atomic physics considerations [Salpeter 1954].
+All the nuclear properties are contained in the resonance energy (Eyes) and the resonance
+strength (wy). The resonance strength contains two factors, the first of which is just statistical,
+
+dependent on the spins of the incoming particles and on the spin of the resonance. (The 6,
+19
+
+
+term takes care of the case of identical particles.) The second factor summarizes the nuclear
+
+structure information in terms of the partial widths, [, and I,, and the total width of the
+resonance, f. If a and 6 are the only open channels, then [=T",+T,; furthermore, if
+
+lr, <I, then wy oI, and the uncertainty in [°, dominates the uncertainty in resonance
+
+strength.
+
+As described by Iliadis [Iadis 1997], a single-particle partial width may be parameterized as
+
+follows:
+
+(2.8)
+
+The subscript c refers to the single-particle channel (the single particle having a mass number
+Ag) in or out of a nucleus with mass number A. Technically, the a-channel is not single-
+
+particle, but a similar formula applies for that case. P, contains the Coulomb and centrifugal
+penetrability; “1, is the reduced mass, and @, =a, (4" 4 AY *) is the channel radius, where
+
+some value around 1.2 fm is chosen for ap. C 1s the isospin Clebsch-Gordan coefficient for
+coupling the nuclear state to the decay channel. S is the single-particle spectroscopic factor,
+which may be roughly understood as the overlap integral between the actual state
+
+wavefunction and a coupled-channel wavefunction describing the initial nucleus plus c
+[Brussard and Glaudemans 1977]. The final factor o, is the dimensionless single-particle
+reduced width and is calculated by evaluating the single-particle radial wave function of the /
+orbit at @,. This wave function is normalized to unity inside the channel radius. O may vaty
+
+between zero and one, one being the Wigner limit [Iliadis 1997].
+
+It is immediately apparent from (2.6) that the reaction rate depends most strongly on the
+resonance energy. There have been many experiments that have precisely located important
+
+resonances in “Ne. Next in importance is the linear dependence on the resonance strength.
+20
+
+
+The experiment described in this thesis measures proton- or alpha-decays from excited states.
+
+The measured decays are normalized to the total detected population of the state, so that we
+
+actually measure the branching ratios. It 1s possible to rewnte the expression for Y:
+
+Vr, \ft,
+
+This new form shows proportionality to 3 factors. The first two factors are the dimensionless
+
+branching ratios.
+
+In addition to measuring the branching ratios, the experiment is sensitive to the angular
+distribution of the decays. In certain cases, this information may be used to determine the spin
+
+and parity of the states in "Ne.
+
+2.2. Production of “F in Novae
+
+Recalling the discussion in chapter 1, “F production in novae is an interesting problem
+because the beta-decay of "“F is thought to be the prime source of the 511-keV line (from
+annihilation in the positronium singlet state) and sub-511-keV continuum y-ray flux [Hernanz,
+José et al. 1999}. The continuum is due to Compton scattering of the line emission and also to
+the 3-photon decays of tnplet-state positronium. Using the resonance strength information
+from Utku et al. [Utku, Ross et al. 1998], Hernanz et al. find that current satellites should be
+able to detect this radiation out to 0.8 kpc and that the satellite INTEGRAL should be
+
+sensitive out to 3 kpc [Hemanz, José et al. 1999]. So far no detection of this radiation from
+
+novae has been made.
+
+2.2.1. Sensitivity to resonances in "Ne
+Using the latest reaction rate compilations [Angulo, Armnould et al. 1999] and the most up-to-
+date information on "Ftp resonances [Utku, Ross et al. 1998; Bardayan, Blackmon et al. 1999]
+
+available at the time, Coc et al. [Coc, Hemanz et al. 2000] varied reaction rates by their error
+
+bars to determine the sensitivity of '*F production on the various reaction rates. For a 1.25 M,
+
+ONe nova, they found that “F+p reactions give an uncertainty of a factor of about 300 in the
+
+21
+
+
+production of *F. For resonances with unmeasured strengths, most notably the broad 38 keV
+
+a . . . > * . . 1
+resonance, the uncertainty is estimated by varying I°, between zero and the Wigner limit’.
+
+This corresponded to a factor of 15 in the “*F(p,y) rate and a factor of 30 in the “F (p,q) rate.
+While the properties of °F are not studied in this experiment, it should be noted that Coc et al.
+
+find an additional factor of 10 uncertainty in “F production comes from the unknown proton
+
+widths of the 66-keV and 179.5-keV “O+p resonances.
+
+Thadis et al. [Iliadis, Champagne et al. 2002] confirmed these results in a survey of the
+sensitivities of isotope production factors to varying reaction rates. They used several
+published nova models to provide temperature-density-profiles for their reaction network
+calculations. They find a factor of as much as 100 sensitivity for “F production due to the
+current ranges for *F(p,a), "O(p,a) and "O(p,y) reaction rates in CO novae. In ONe novae,
+
+the sensitivities to ’O(p,y) and "F(p,y) are as much as 500. Their sensitivity to “O(p,a) is only
+
+as much as 110 in nova models with 1.15 MS Myp $1.25 M,,. They also found a factor of as
+
+much as 600 sensitivity in "F production to the reaction “F(p,y) in the subset of models with
+peak temperatures greater than 250 MK and Myp21.25 M,. “F(p,y) produces “Ne, which may
+
+then decay to ““F with a lifetime of 2.41 seconds.
+
+In summary, for understanding the production of "F in novae, the three most important
+nuclear reaction rates to measure are "F(p,y), "F(p,y) and “F(p,a) in approximately that order.
+
+The branching ratios measured in this experment help to more precisely determine the
+
+reaction rates for "F-+p.
+
+2.2.2. Proton resonances in "Ne
+
+Table 2 summarizes the dred experimental knowledge of proton resonance properties in Ne.
+Additional inferences may be made about the properties of these states by appealing to isospin
+symmetry, which claims that a nucleus and its isospin mirror should have identical properties.
+Ne’s isospin mirror, obtained by swapping the proton and neutron numbers, is °F. Utku et
+
+al. [Utku, Ross et al. 1998] performed a set of isospin mirror reaction studies in order to make
+
+1 See the discussion below equations (2.8) for a definition of Wigner limit.
+22
+
+
+isospin mirror assignments between levels in the two nuclei: “O(Li,t) / “OCLi,He) and
+“Ne(d,t) / °Ne(d,He). Their results, along with the properties that have been derived from
+them, are displayed in Table 2 and Table 3. These results have been supported by an additional
+study of the isospin mirror reactions "C(°B,t)°Ne / ?C(°BSHe)”F at WNSL [Lewis,
+Caggiano et al. 2002].
+
+8000 —
+7500 - 25002)
+ans oo 72537)
+i
+7070 (312+ (=0) 7210(?)
+7000 —
+6861 (7/2. 1=3)
+6742 (3/2-, L=1)
+6500 — 6437 (1/2. L=D) p-threshold_
+6411
+_ 6000 —
+=>
+o
+x
+tu
+5500 —
+5351 (1/2+, L=1)
+ita {5i2+, 1 m3}
+5000 +
+4783 (J=?) a 4712 (5/2-, L=2)
+4600 (5/2+, L=3)
+4500 — ;
+4379 (7i2+, L=3) 4549 (3/2-, L=2)
+4197 (712. [=4\
+4140 (9/2-, L=4)
+4000 —
+4033 (3/2+, L=1)
+3500 — a._-threshold
+3529
+
+19
+Ne
+
+Figure 2: !°Ne level diagram. The spins and parities, where known,
+are given in parentheses after the level excitations. The orbital
+angular momenta for '5O,,+a are given below the proton
+threshold. Above the proton threshold, the orbital angular momenta
+are for 8F,. +p.
+
+23
+
+
+Table 2: Previously determined parameters of '8F+p resonances.
+Except where noted, all branching ratios are from measurements by
+Utku et al. (Utku, Ross et al. 1998]
+
+Eres! | 3, [MeV J’ Ems keV} |) PYF | T/T r @y(P,c)
+(keV) (keV) (keV) (keV)
+6.419
+26(9)| 6.437 26(9)2 216(19)
+39(6)| 6.450
+287(6)| 6.698 <0,9'103
+330(6)| 6.742 | (3/2,1/2) 331(7)2 1.04(8)
+324(7)3 3,5(16)-103
+332(17)4 1.48(46)-10°3
+450(6)| 6.861 450(7)2 | <0.025 | 0.96(8) <0.8-:103
+659(7) | 7.070 3/2* 6569)? | 0.37(4) | 0.64(6)
+664.7(16)5 | 0.39(2)5 39.0(16) 6.2(3)
+657.5(18)° 34.2(25) 4.7(2)
+653(7)6 32(20) 2.7(7)
+638(15)’ | 0.4-0.6 5.6(6)
+762(5) | 7.173 799(20)?
+827(6)| 7.238 842(10)?
+915(15)2
+108909) | 7.500 0.84(4) | 0.16(2) | 16(16)
+1120(11) | 7.531 1120(15)?2 | 0.67(8) | 0.336)} 31010)
+1197(11) | 7.608 1205(16)2 | 0.974) | 0.04(2)| 45(16)
+1233(12)| 7.644 0.37(6) | 0.64(4) | 43(16)
+1408(11) | 7.819 0.190) | 0.81(11) | 22116
+
+1 fUtku, Ross et al. 1998}
+
+2 fTilley, Weller et al. 1995]
+
+3 [Graulich, Binon et al. 1997]
+
+4 [Bardayan, Batchelder et al. 2002] J" = 3/2: assumed. See §4.6.1 for more information.
+5 fBardayan, Blackmon et al. 2001]
+§ [Rehm, Paul et al. 1996]
+7 (Coszach, Cogneau et al. 1995]
+
+24
+
+
+
+Table 3: Properties of '8F-+p resonances inferred from mirror
+assignments with srates in Ne. Assuming 82 (? Ne) = 02(PF ),
+T,(?Ney=T,(?F) and 8% =0.1(0.01) for even(odd) parity
+states. [Utku, Ross et al. 1998]
+
+Ee | ECE |J* |T r, T, |T, wy(p,a) | oy(p,y)
+(keV) | (keV) (eV) (eV) (eV) | ©V) (eV) (eV)
+
+8 6497 | 3/2" | <1-10° | 3.50107) <1-10° | 0.85 2.310 | 2.0107
+26 6429 | 1/2 | x 6.6107 | x 1.1-107° | 2.2-107° | 1.1107
+38 6528" | 3/2" | 4.340? | 2540" | 4.340% | 1.2 1.740" | 5.01075
+287 | 6838** | 5/2+ | 1.2-10° | 0.27 1.210? | 0.33 0.27 7.5 10°
+330 16787 |3/2 |2.7:10° | 60! 2.7-10°*} 5.5 3.5 8.1107
+450 |6927 | 7/2 {|3.1-10° 11.6107 | 3.1-10° | 24 2.110? | 1.7:10°
+659 7100 | 3/27 | x 2.4107 | * x k 2.410" |
+762 | 7166" |.11/2 |-12 9.410° | 12 0.17 1.9-10* | 2.7-10°%
+827 |7262 |3/2° |<10' | <410° | <610° |
+
+2.3. Breakout from HotCNO via *O(a,y7)
+
+Sections 1.1 and 1.3 descnbed how the waiting point nuclei in the hotCNO processes can be a
+bottleneck for energy generation, and how in order for the expected rates of energy generation
+to occur, there must be some kind of breakout to higher-mass burning processes. "O(a,y) has
+been discussed as a possible path for breakout [Wallace and Woosley 1981; Wiescher, Gérres
+et al. 1999]. The a-threshold in “Ne lies at 3.5294 MeV, well below the p-threshold at 6.4112
+
+* Measured directly, see Table 2.
+
+™ Very tentative assignment.
+
+1 [Bardayan, Batchelder et al. 2002} recently reported a direct measurement of '8F(p,«) giving I, = 2.240.7 eV.
+
+“ Inferred from branching ratio in Table 2.
+
+25
+
+
+
+MeV and the n-threshold at 11.639 MeV. Therefore, for states of importance in “O(a,y), 1.€.,
+states with 4 MeV < E, < 5.5 MeV, the only partial widths to consider are ['y and I'g.
+
+Table 4 shows the first 10 states above the o-threshold. Recalling the earlier discussion of
+reaction rate dependence on resonance energy, these are the only states one needs to consider
+in order to calculate the °O(a.,y) reaction rate. The important resonance energies should lie in
+the Gamow window from £,-A to £,+A, defined fe.g., Rolfs and Rodney 1988] by the
+
+peak in probability resulting from the product of the Maxwell-Boltzmann distribution of
+kinetic energies and the Coulomb tunneling probability:
+
+E, =1.22(2?22u02) > keV
+. (2.10)
+A=0.749(Z2Z2 ue)” keV
+
+where = 4A, [lA +A,), the A, and Z, refer to the mass and charge numbers of the two
+
+reacting nuclei, and 7, is the temperature in MK. For possible peak temperatures of 0.2-0.35
+GK in novae (Davids, van den Berg et al. 2003], the Gamow window ranges from 300-700
+keV, implying that only the first three resonances in Table 4 may play a significant role. The
+high L=4 centrifugal barner for the 611- and 668-keV resonances precludes them from playing
+a significant role compared to the L=1 504-keV resonance. Davids et al. predict from their
+measurement of J3/J” and shell model predictions of /} using Coulomb excitation data
+[Hackman, Austin et al. 2000] that the 504-keV resonance dominates the total reaction rate up
+to temperatures of 0.5 GK. It is not, however, predicted to outpace the B” decay rate (t = 176
+
+sec) in novae, even if one uses the upper limit estimated by Rehm et al. [Rehm, Wuosmaza et al.
+2002; Rehm 2003].
+
+On neutron stars, where x-ray burster peak temperatures are estimated to range up to 1-2 GK
+[Davids, van den Berg et al. 2003], the Gamow window range is 775-2450 keV, and the
+
+resonances above 668 keV in Table 4 may play a role, as well as other higher-lying resonances
+
+where the strengths are not yet measured. Davids et al. predict that "O(a,y) plays a role in
+
+breakout in this case.
+
+26
+
+
+2.4. Summary
+
+It has been my goal in this chapter to show how in both novae and x-ray bursters, there are
+unresolved questions about both the fueling of the explosions and the observable ashes that
+are left over, and that answering these questions depends, in part, on understanding the
+properties of resonances an ’’Ne through which p- and a@- burning nuclear reaction may occur.
+The following chapters describe the "F(He,t) coincidence expermment for measuring the
+
+branching ratios to the p, and a, channels.
+
+2/
+
+
+Table 4: Previous experimentally determined a-branching ratios for
+states in the Gamow range.
+
+I. / T measurements
+
+E.. E, y L | °F He,t) | d(*Nep) | pC'Ne.t) | °NeCHe,a)
+
+(keV) i 2 3 4
+503.7(25) <4,3 10" <7.6:10"
+
+.1183(10)
+
+t [Magnus 1988; Magnus, Smith et al. 1990]
+2 (Laird, Ostrowski et al. 2001] The confidence level on the upper limits is not given.
+3 [Davids, van den Berg et al. 2003] The confidence level on the upper limits is 90%.
+
+4 [Rehm, Wuosmaa et al. 2002; Rehm 2003] preliminary. ‘The upper limit is a conservative 90% upper limit chosen here using
+figure 1a from [Narsky 2000] and based on [Rehm 2003] where it was stated there wete zeto coincidence counts observed
+out of 3300 events (100% efficiency assumed).
+
+23
+
+
+Chapter 3
+
+Chapter 3: Experimental Setup for ’F(’He,t)”Ne(x,)x,
+
+3.1. The Experiment
+
+On the basis of what we have seen in the previous chapter, the astrophysical reaction rates for
+"*F(p,), “F(p,y) and °O(a.,y) need to be known with greater certainty. As shown in section
+2.1, we can improve our knowledge of the reaction rate by measuring particle branching ratios
+in Ne. Particle branching ratios in "Ne have previously been measured using the reaction
+°FCHe,t) (Magnus, Smith et al. 1990; Utku, Ross et al. 1998]. In the current study, these
+measurements were repeated, using an array of large solid angle ion-implanted silicon strip
+detectors to measure decay protons and alphas from the residual "Ne nucleus, i.e., to detect
+?Ne’—>"F+p and “Ne—>"O+a. By measuring the number of these decays more efficiently, it
+
+was possible to determine the proton and alpha partial widths of these states more accurately.
+
+3.2, Accelerator
+
+The Yale ESTU (Extended Stretched TransUranium) Tandem Van de Graaf accelerator was
+used to accelerate the beam of “He to 25 MeV. The negative ions (He’) were produced by a
+duo-plasmatron ion source [e.g., Rolfs and Rodney 1988]. These were transmitted to the high
+voltage terminal in the ESTU, where a voltage of approximately 8.33 MV was maintained. A
+thin carbon foil at the terminal strips off all three electrons from the negative “He ions to give
+
+them a charge of +2e, after which they are further accelerated while exiting the accelerator.
+
+An analyzing magnet at the high-energy end (see Figure 3) of the ESTU determines the purity
+and energy of the beam. Charged particles in a region of constant magnetic field move in a
+
+circular path determined by the following equation:
+
+V2mT +T?
+
+p=10.18 OB (3.1)
+
+29
+
+
+Control
+ROom
+
+tan
+
+Enge
+Vix
+
+Hon ESTU Analyzing
+SOUICe Tandem Magnet
+
+Figure 3: Layout of the Wnght Nuclear Structure Lab.
+
+In equation (3.1), is the radius of the path in cm, # 1s the mass of the particle in amu, T’1s its
+kinetic energy in MeV, Q is its charge number, and B is the magnetic field in Tesla. The
+analyzing magnet has a central bending radius of 179 cm, and a typical aperture of acceptance
+5 mm wide. Regulating the Van de Graaf voltage from the aperture shit currents, which are
+produced by the small tails of the beam distribution, gives a AE/E of about 2 10% for our "He
+beam. The accuracy of the calibration is also about 10“, using the precisely known T=3/2
+“°C +p elastic scattering resonance at E,=14.231 MeV [Overley, Parker et al. 1969].
+
+3.3. Enge Split-Pole Spectrograph
+The Enge spectrograph at Yale is an instrument for precise measurement of the momenta of
+charged particles. It can be used to measure the population of excited states of nuclei in beam-
+
+induced nuclear reactions. It does this by focusing particles from the target position to a
+
+30
+
+
+position along a focal plane (which is a function of momentum, charge and B-field). It was
+designed to maximize acceptance without sacrificing resolving power [Enge 1979]. When
+making use of ray-tracing in the detector (see Figure 13), the spectrograph accepts up to
+
+A8=160 mrad and Ad=80 mrad or a total solid angle of 12.8 msr at the entrance.
+
+Figure 4: Enge split-pole spectrograph at zero degrees with the
+scattering chamber and YLSA schematically shown.
+
+As its name indicates, the spectrograph consists of two pole pieces (see Figure 4) enclosed by a
+single coil [Spencer and Enge 1967; Enge 1979]. The edges of the pole pieces are shaped to
+provide 2™ order focusing of particles from the same reaction channel, but of slightly differing
+momentum and direction from the target [Enge 1979]. The dispersion, D = ax/&(Ap/ p, ),
+which determines the amount of displacement at the focal plane per fractional change in
+momentum, has been made constant across the entire focal plane by a corrective insert after
+
+the second pole piece. Significant 3" order horizontal 8 dependence remains, but we are able
+31
+
+
+to correct this aberration in offline data analysis using trajectory information from a second
+position sensitive wire in the focal plane detector (see below). The magnifications of the beam
+spot in the honzontal and vertical directions, respectively, are 0.39 and 2.9. The spectrograph is
+sensitive to all charged particles of appropnate momenta passing through the entrance
+aperture with 51.1 cm<p<92.0 cm. The maximum attainable B-field is 16.3 kG. The field used
+
+for this experiment was approximately 12.9 kG.
+
+The spectrograph was set at 8=0° in order to simplify the geometry and interpretation of the
+coincident decay data. The beam axis is the axis of symmetry for our silicon detector array, the
+Yale Lampshade Array (YLSA, see §3.5). With the spectrograph at 0°, the kinematics
+simplifies, since the average velocity of the decaying “Ne is on the beam axis. The full
+
+acceptance of the spectrograph was used in order to maximize the expermment’s yield.
+
+3.4. Focal Plane Detector
+
+The focal plane detector is an isobutane gas-filled ionization chamber (see Figure 5, Figure 6).
+It 1s designed to separate and identify different species of light ions, as well as precisely
+measunng their position along the focal plane. A cathode plate covers the bottom of the entire
+active region of the detector, and is given a negative bias. A set of anodes at ground are along
+the top, as well as the two position-sensitive wires. A set of equally spaced thin wires is at the
+entrance, along with an identical set is at the downstream exit, connected by copper strips
+along the sides. These wires and strips are biased in steps from the cathode voltage up to
+ground in order to reduce the fringe fields, maximizing the useful area of the detector. In
+addition, two grids, between the incident ions and the top of the detector, are biased to
+
+provide optimal field gradient for the collection of electrons at the position-sensitive wires.
+
+32
+
+
+Entrance
+Window .
+—— > - Field Shaping Wires
+
+Plastic
+Scintillator
+
+Figure 5: Side view of focal plane detector.
+
+A AE signal, representing the energy lost by incident ions in the gas, is read off of the cathode.
+It is produced when the ionization electrons pass into the region between the above-
+mentioned grids. A AE signal is also available from the anode section between the two
+position-sensitive wire assemblies. This anode produces signals when the ionization electrons
+pass out of the region between the grids. At the downstream end of the entire detector there is
+placed a plastic scintillator (6.35 mm thick BC-404), which provides a residual energy (E)
+signal. The light produced in the plastic by a stopping ion propagates down to photomultiplier
+tubes placed at each end. The scintillator’s time resolution is roughly 10 ns, whereas the gas
+detector’s time resolution is hundreds of nanoseconds. Therefore, for this experiment the
+scintillator also played a crucial role in defining the fast trigger and timing START for all the
+
+channels of electronics devoted to measuring the times of coincident events in YLSA.
+
+33
+
+
+Copper Pick-up Pads
+
+Delay Line
+Chip
+& Front
+AE -1 ra f Wire
+yard Ll I a
+ire
+
+w/e
+
+Plastic Scintillator
+
+[LT
+
+Figure 6: Top view of focal plane detector. The arrows schematically
+illustrate a the possible trajectories for projectiles from a certain
+reaction channel, if the front wire not positioned at the focal plane.
+§4.2 discusses how corrections may be made.
+
+The position along each of the two wires 1s determined by a delay-line method. The wires are
+0.001” diameter gold-plated tungsten and have a large positive bias on them, typically 1500 V.
+They capture an avalanche of electrons when a passing particle ionizes the isobutane. Parallel
+to the wire, a set of conducting pads (see [Chen 1999] for further description) picks up an
+image of this charge. The current pulse picked up on the pads travels through a delay line
+(Allen Avionics LC050Z,100B tapped lumped constant delay-line chips, 50 nsec/chip, 1
+chip/inch or 1.97 psec/m: the FW has 26 chips and the RW has 28 chips). The time
+differences between the signals at each end of the delay lines determines the positions. The
+upstream position-sensitive wire is placed at the focal plane of the spectrograph. The
+downstream wire is 14 cm further downstream (10 cm displacement between the parallel
+
+wires), and is used mainly for the trajectory corrections described in §3.3.
+
+The position of the focal plane is determined by the kinematic shift parameter, &, for the
+
+reaction channel of interest. The position of the focal plane has a simple linear relationship
+
+34
+
+
+with 4 and has been calibrated using an alpha source (€=0) and several different reactions. It
+
+is defined by [Enge 1979]:
+Z=Iy- Alk!
+el P A(In(p)) (3.2)
+ pae de
+
+In (3.2), z is the position of the focal plane; A is a constant; p(@) is the momentum of the
+particle detected in the focal plane detector; and @ is the lab angle in radians. In general, &
+varies for different states over the sensitive region of the detector. The detector can be moved
+back and forth with a motorized assembly, where a variable resistor reads the position. The
+position is set so that the most interesting states are in the best focus. The procedure for
+
+correcting for the higher order aberrations in the focusing is described in §4.2.
+
+3.5. Yale Lamp Shade Array
+
+The Yale Lamp Shade Array (YLSA) was designed and constructed for this experiment. It
+contains five silicon strip detectors of the type used in the Louvain-Edinburgh Detector Array
+(see Figure 7) [Davinson, Bradfield-Smith et al. 2000]. (From this point forward, “segment”
+will refer to one of the five detectors.) Each detector has 16 annular staips (5mm wide from
+t= 40 mm to r=130 mm in a typical flat array) corresponding to a total of 80 energy signals and
+80 associated time signals for the full array. The detectors are approximately 500 jm thick,
+making them capable of stopping ~8 MeV protons or ~32 MeV alphas. They are
+manufactured by Micron Semiconductor Ltd. (UK). Members of our research group have
+some prior experience with this type of detector, having measured resonance strengths in
+*Ne[Bardayan 1999; Bardayan, Blackmon et al. 1999; Blackmon, Bardayan et al. 2001],
+*Ne[Bardayan, Blackmon et al. 2000] and “Mg[Bradfield-Smith 1999; Bradfield-Smith,
+Davinson et al. 1999; Bradfield-Smith, Davinson et al. 1999] in tadioactive ion beam
+
+experiments at the Holifield Radioactive Ion Beam Facility (HRIBF) and Louvain La Neuve
+(LLN).
+
+35
+
+
+The detectors are arranged in a “lampshade” configuration, i.e., they are folded forward so as
+to form the sides of a pyramid with a pentagonal base Gee Figure 8). This particular
+configuration has the advantage of a relatively large solid angle in a confined vertical and
+horizontal space, and was chosen because of the limited space in the scattering chamber for
+the spectrograph. A disadvantage is that the annular strips are no longer simple intervals in 9,
+which makes the data analysis more difficult. In practice, it was possible to understand the
+efficiency of the array using Monte Carlo simulations (see Figure 10 and §4.1 for details). In
+order to improve the statistics in the final data analysis, the data was grouped into four bins
+containing four strips each. This had the further advantage of reducing the significance of the
+overlapping angles. Monte Carlo simulations determined for each resonance the mean 0.,, for
+
+each of these bins.
+
+Figure 7: A segment of YLSA. The length dimensions are given in
+cm. There are actually 1-mm gaps between strips.
+
+Bias 1s applied to the detectors on the large “backplane” contact, which is the side opposite the
+
+p-f junctions for the individual strips. It was found during initial experiments with YLSA in a
+
+“high” beam current environment (several pnA or more) that 8-clectrons from the target
+36
+
+
+charge up the non-conductive surfaces of YLSA and impair detector function [Bradfield-
+Smith, Lewis et al. 2002]. The strip contacts are normally on the side facing the target. In our
+experiment, however, in order to protect them from 6-electrons, we chose to face them away
+from the target, so that the particles enter the back of the detector (.¢., the side opposite the p-
+n junctions). This is not a significant problem, but it does mean that we had to fully deplete the
+detectors with a bias voltage in order to get the full energy signals. It was determined with an
+alpha source that 70 volts was an optimal bias. Changing the bias from 70 V down to 60 V
+results in a slight worsening of resolutions and very little change in peak position. We biased
+
+the detectors with 100 V during the experiment, in order that any unexpected rise in leakage
+
+current would still allow the detectors to remain fully depleted.
+
+Figure 8: CAD design of YLSA frame with detectors mounted.
+
+Energy calibration of YLSA is achieved using a “*Th o-source which has several well-known
+peaks. Software was developed to automatically find these peaks in as many of the 80 channels
+as possible, which are then each fitted by a Gaussian shape. The positions of the strongest
+
+peaks are linearly fitted to expected energy deposited in YLSA, as calculated assuming a
+37
+
+
+nominal aluminum dead layer thickness of 0.2 um [Davinson, Bradfield-Smith et al. 2000]. For
+a time calibration, a pulser is used to create several self-triggered time peaks in the time spectra.
+
+Those peaks are fit in a similar fashion to yield the time calibration.
+
+f
+f
+f
+;
+}
+/
+
+/ Tuning
+/ Collimator
+
+a
+| [| Target
+
+Figure 9: Protective measures in the scattering chamber to prevent
+charging of exposed insulator on YLSA by electrons. The tuning
+collimators rotated out of the way after tuning the beam. +500 volts
+were applied to the target ladder, shield and mount whenever beam
+was present. Note the orientation of the segments in the blowup.
+
+38
+
+
+0.0030 - oO
+, Q-
+0 0.0025 - AO:
+4 1 io 2
+® ~ 2
+> 0.0020 a) =
+c ao wo
+9 000545 8s 2 8 8
+uv) re =)
+S 1 ae _ 2
+oa aot
+i ane roth bg |
+LL 0.0005 + ane moh |
+125 130 135 140 145 150 155 160 165 170
+Lab 6 (°)
+
+Figure 10: A Monte Carlo simulation of the solid angle of YLSA. 10°
+events were generated isotropically in the lab frame, and events
+which intersected YLSA were counted as hits. There is significant
+overlap in 6 between adjacent strips.
+
+YLSA is placed at backward angles in the scattering chamber with its actrve region extending
+from §=131° to 0=166°, subtending approximately 14% of lab solid angle (see Figure 10).
+This is done in order to avoid the large forward fluxes of protons, deuterons and alphas from
+stripping and pickup reactions. If the array were placed in the forward hemisphere (Q,5,=14°-
+49°) without any protective absorbers, the flux of scattered beam and reaction products would
+soon damage the detector so that it couldn’t be used. On "C, cross sections to (He,p), (Hed)
+and (He,a) were estimated from reported measurements near E,.,,,=25 MeV at the forward
+angles to be 10 mb/sr, 900 mb/sr and 500 mb/sr respectively [Hahn 1967; Matsuda,
+Nakanishi et al. 1968]’. On Ca, the same quantities were estimated as 0.3, 300 and 200 mb/sr
+
+1 [Hahn 1967} Exean=24.8 MeV on !°C; [Matsuda, Nakanishi et al. 1968] Eteam™25.3 MeV on 12C
+39
+
+
+(Schlegel, Schmitt et al. 1970; Dzhamalov and Dolinskii 1972; Apell, Gemeinhardt et al.
+1975}'"". These cross-sections were estimated here to be 50 times measured cross-sections to
+the ground states, based on the pattern in those references when cross-sections to excited
+states were measured, too . At the expersmental beam current of 20 pnA, this would add up to
+a rate of 3400 particles cm* sec’ in YLSA. It takes the implantation of approximately 2.0-10°
+heavy ions-cm™ to kill a silicon junction detector [Dearnaley 1963]. However, serious
+detenoration (resulting in worse energy resolution) shows up at one-tenth that dosage. The
+above rate would reach this point within a day. With protective absorbers that eliminate the
+lower energy (majority) fluxes, the energy loss and straggling of the interesting protons and
+alphas is so severe as to prohibit measuring any useful branching ratios. The fitted DWBA
+angular distributions typically dropped by 2-4 orders of magnitude at the backward angles,
+giving a much longer useful hfe for the detectors. For this reason, we performed the
+experiment with the array at backward angles. We were also careful to expose these detectors
+
+to beam conditions only when there was a good chance of getting useful data.
+
+3.6, Protection of YLSA
+
+3.6.1. Beam Scatter
+
+A schematic of the scatterng chamber configuration may be seen in Figure 9. The beam was
+ultimately incident on a target at the center of the chamber consisting of 80 jtg/cm* CaF, on
+10 pg/cm’ carbon. The beam was tuned a diameter of 2 mm. There is a protective sheet of
+aluminum placed between the detectors and the spectrograph entrance, to protect YLSA from
+
+backscattering from the downstream collimator during tuning.
+
+There is also a tuning collimator at the chamber entrance upstream of the array. We opted for
+this in order to avoid the detectors having a view of a target position collimator during tuning.
+Scattering off of a metal collimator at the target position would be fatal to the functioning of
+
+the detectors. In order to avoid damage to YLSA due to beam scattered from the upstream
+
+1 Schlegel, Schmitt et al. 1970] Epam=18 MeV on :4243.4,48Cq
+2 (Dzhamalov and Dolinskit 1972] Exeam=24.3 MeV on “Ca
+3 [Apell, Gemeinhardt et al. 1975] Eneam=25 MeV on 41Ca
+40
+
+
+collimator, the mount completely shields YLSA from such scattered beam. We have tested
+that using the two collimators (up- and downstream) still gives an acceptable tune (~2 mm
+beam spot) at the target position. An arm fixed to a gear holds the collimators, so that they
+
+may be rotated out of the way after tuning.
+
+3.6.2. Electrons
+
+Commissioning runs were carried out using an ‘O beam. In our initial tests, the leakage
+current in YLSA was found to grow whenever beam was on target. As described elsewhere,
+the main cause of this is a high flux of electrons incident on YLSA (Bradfield-Smith, Lewis et
+al. 2001]. One way to reduce the flux is to use a fully stripped beam. Initial commissioning runs
+with YLSA revealed charging up of the exposed insulating surfaces on the detectors by
+electrons ejected from the target. To eliminate this, rare-earth magnets were mounted to the
+aluminum sheet to either side of the target. The sides of the detectors with the aluminum
+annular strip contacts face away from the target. This protects the exposed SiO, between the
+strip contacts. The target ladder and detector mount are biased using a power supply at +500
+volts. Subsequent experments now use +600 V from dry cells, which reduces electronic
+noise.) Biasing the target ladder suppresses the ejection of many of the electrons, and lowers
+the energy of others enough so that they will spiral around the magnetic field lines between the
+rare-earth magnets. Bias is also applied to the detector amount and attached foil sheets placed
+parallel to and behind the segments. This provides in a strong attractive electric field away
+from the vulnerable surfaces. The electrons are harmlessly pulled into the foil, and there is no
+more charging of the detectors. The combination of all these steps has enabled us to operate
+
+with no significant increase in detector leakage current during a several-day run.
+
+3.7. Data Acquisition
+
+3.7.1. Signal Processing
+
+All signals from the focal plane detector are handled via standard electronics, with all tasks
+after any pre-amplification stage handled by NIM-standard modules in the data collection area
+(see Figure 11). YLSA’s signals are handled by more integrated circuitry. The signals from
+strips in YLSA are brought through 34-pin vacuum-feedthrough connectors on the top of the
+
+41
+
+
+scattering chamber. Motherboards’ on the outside carry the signals through as many as 34
+separate charge pre-amplifiers’ (32 strips, and 2 backplane “sum” signals). The biases for
+YLSA are also supplied through these motherboards to the backplanes of up to 2 segments
+
+each.
+
+The pre-amplified signals are carried through approximately 15 meters of shielded “twist-n-
+flat’ 34-line ribbon cable to the amplifiers in the data collection area. Shaping amplifiers in a
+special crate’ process the signals. The amplifiers are organized with 8 channels (on replaceable
+cards) to a module. Each amplifier channel includes a discriminator as well, which provides the
+time signal for each separate stp. The 80 time signals are ECL-logic and are carried through
+300-nsec ECL delay lines housed in NIM modules*. After the delay circuits, the time signals
+are brought into a TDC (time-to-digital converter) that takes its START from the fast OR of
+the scintillator’s photomultiplier tubes. The 80 energy signals and the signals from the focal
+plane detector are brought into the ADC’s, which are gated by the same scintillator event. The
+ADC’s and TDC’s are VME-6U modules’ with 32 channels each.
+
+In addition, a scaler module in the VME crate’ is fed logic signals to count the trigger rates,
+
+beam current, and a clock.
+
+3.7.2. Conversion and Data Processing
+
+A computer running the Vx-Works operating system takes the data from the ADC and TDC
+buffers and stores it in an 8-kbyte memory buffer. When this buffer fills, the computer ships
+the events over a private Ethemet to a workstation, then clears the buffer for more data. The
+workstation runs a Java-based acquisition and display package called Jam {Swartz, Visser et al.
+2001], which stores the event data to a hard dnve, At the same time, it uses a sort routine to
+sort the data into 1-D and 2-D spectra. These spectra may contain 1-D and 2-D gates drawn
+
+by the experimenter. These gates are used for the particle identification in the focal plane
+
+' Designed and produced by RIS Corporation in Knoxville, TN (Model RIS-13040Y).
+? Purchased from the Instrumentation Division at Brookhaven National Laboratory in Upton, NY.
+3 Crate and shaping amplifiers (RAL109) purchased from Rutherford Appleton Laboratory in Oxfordshire, UK.
+‘The ECL delay modules were designed and built in the WNSL electronics shop by Tom Baker and Richard Wagner.
+5 ADC's (VX785), TDC’s (VX775), and scaler module (V260) produced by CAEN in Viareggio, Italy.
+
+42
+
+
+detector, and to select out the true proton decay and alpha decay events by timing and
+kinematic constraints. Additionally, Jam interacts with the VME computer to display
+information about the scalers. At the end of each run, a file is saved which stores all the
+
+produced spectra, gates, and scaler values.
+
+3.8. The four data sets
+
+The data that were used for the final analysis presented here were divided into four parts, each
+of which was analyzed separately. For the first data, we used ADC thresholds on the YLSA
+channels equivalent to 200 keV in deposited energy. The second set of data was collected
+immediately after the first, but with the thresholds lowered to 100 keV. The third set of data
+was taken with the same 100 keV thresholds as the second set, but is considered separately
+because the B-field in the spectrograph was (inescapably) slightly different. For the fourth set
+of data, we removed the ADC which processed the focal plane detector signals from the
+control bus that the other ADC’s and TDC’s share. This should have allowed us to shorten
+the conversion window in the YLSA ADC’s to 2 Us from the 8 pts which the focal plane
+signals require. In this way, we hoped to reduce the pileup in the YLSA when two particles
+interact with the detector within the conversion window. It was discovered, when analyzing
+the data, that our ADC’s and TDC’s randomly dropped a fixed percentage of coincidence
+events (see Table 1). Section 4.4.2 explains how these numbers were determined.
+
+Table 5: Summary of experimental runs. See §3.8 for an explanation
+of the 4% column.
+
+DataSet Total Hours _I,,, (pnA) Coincidence
+
+Efficiency (%)
+1*June 15.35 19.7 86.7£2.7
+2% June 27.76 19.2 88.8+2.6
+July 26.33 19.4 88.842.6
+2" July 51.32 20.0 58.1£1.8
+
+43
+
+
+_ iPS CFD |
+
+YLSA Pree ST delay | r—LSCA
+| PMT Anode L | PS
+
+PM Anode R | PIg=>—1.
+
+Po Pe
+
+Cathode |--—-Pré=—NS>
+_ Anode po Pre
+
+FW-L  }+-—
+
+FW-R
+
+RW-L -— Delay
+
+FWPH -——JS> ae
+RWPH KR 2 Gate
+PMT Dynode Ri L--~ | Amp | Out
+
+Figure 11: Schematic view of electronics used in the experiment.
+Amplifiers are shown as triangles, with pre-amps designated by ‘Pre’,
+shaping amps designated by a Gaussian pulse and sum amps
+
+designated by ‘+’
+
+or ‘Sum’.
+
+
+Chapter 4
+
+Chapter 4: Results and Analysis
+
+4.1, YLSA Efficiency
+The efficiency of the detector array varies for different states and decay channels in Ne, due
+to differing kinematics for the decays. These efficiencies were determined with a Monte Carlo
+code that simulates the kinematics of “Mg production and decay. See Appendix A for details
+on the algonthm used.
+
+4.2. Particle ID
+
+The (He,t) reaction is particularly clean in terms of identifying particles with the focal plane
+detector. With beam energy of 25 MeV, the reaction Q-values are such that only deuterons and
+tritons are incident on the focal plane of the spectrometer. All other particles are much less
+
+magnetically rigid and get bent off the focal plane.
+
+Tritons are selected using two-dimensional plots of the position (momentum, or Bp), energy
+(E) detected in the scintillator, and energy loss (AE) in the gas (see Figure 12). Two-
+dimensional plots using an additional AE from the anode section of the detector provided
+useful secondary information. A trajectory condition is also applied, by using a gate on front-
+wire position (FW) vs. rear-wire position (RW) and gates front-Y (FY) vs. rear-Y and FY vs.
+FW.
+
+Corrections are applied to the FW spectrum using RW information. After defining
+THETA=RW-FW-offset, we plot FW vs. THETA, and fit a 4" order polynomial
+FW=P*(THETA) for various strong triton peaks across the spectrum. This relationship as a
+function of position is then interpolated to re-sort the data and give a corrected FW spectrum
+
+(see Figure 13).
+
+45
+
+
+Energy (Scintillator)
+
+AE (Cathode)
+
+Bp (FW Position)
+
+Figure 12: Particle identification in the focal plane detector showing
+triton gates. The top panel shows energy detected in the scintillator
+vs. position along the focal plane, gated on AE vs. Bp. The vertical
+axis of the bottom panel shows energy loss in the isobutane gas. The
+AE vs. Bp plot has been gated on E vs. Bp. The horizontal bands in
+the bottom pane are due to hardware gates in the trigger electronics.
+
+
+Initial
+
+"Theta"
+
+"Theta"
+
+Position (FW)
+
+Figure 13: “Theta” parameter vs. focal plane position before and
+after correcting for aberrations in the spectrograph focusing.
+“Theta” is essentially a difference between position measured at the
+reat wire and position measured at the front wire.
+
+4.3. Kinematic Selection of Decays
+Decay particles are identified by the energy deposited in YLSA for a coincidence event. The
+resonanice’s excess energy above the particle threshold is released as kinetic energy shared
+
+between the decay particle and the residual nucleus. In the case of "Ne "O,,+0, the °O
+
+gets about 4/19 of the total energy, and the @ gets the other 15/19. Likewise for
+
+47
+
+
+"Ne "Ftp, the proton gets approximately 18/19 of the total energy and the “F the
+
+remaining 1/19.
+
+We detect the proton or Q, and not the heavy residual nucleus, which is moving so slowly that
+it stops in the target. Also, when the decay particle is traveling backwards into YLSA, the
+residual nucleus travels forward. In YLSA, the peaks due to particular decays are spread out
+due to the finite angular acceptance (kinematic broadening) and energy straggling in the target
+and detector dead layer. The lower panel of Figure 14 shows how protons to the “F ground
+state and alphas to the '°O ground state were selected on the basis of their kinematics. This
+plot shows the sum of data from all the segments and strips of YLSA; the energy deposited in
+YLSA is further spread out due to a slight angular dependence in the kinetic energy in the
+decay particles. In this plot, the horizontal axis is equivalent to the momentum of the triton,
+and the vertical axis is the energy of the decay particles, so one can see that the separation into
+diagonal bands expresses the energy conservation condition
+Triton * Uecay = T seam + Q — (Tve +7 nat ) 4.1)
+
+where Q is the Q-value for the reaction (-E, ["Ne]-3.2571 MeV), Theam is the beam energy,
+and Te is the lab energy of the Ne and 7, final 18 the lab energy of the final daughter nucleus.
+
+The left hand side of (4.1) is roughly constant, since Tie and Tyna is are small relative to the
+
+other terms.
+
+Once a gate has been set on the decay channel, a gate may be drawn on the summed time
+spectrum (see Figure 15). Gates are also drawn outside the time peak in order to analyze
+
+background “accidental” coincidences.
+
+
+120 -
+2 100 — :
+”
+o 80 - : :
+© * ‘
+R ©) ;
+20 - ‘
+
+b hte ee
+
+a ed ak i tal ota a ele he alin amet satel see
+
+©
+
+|
+500 1000 1500 2000 2500
+
+Position (Channels)
+
+Figure 14: Kinematic selection of the decay channels out of !Ne.
+The 2D plot is of events gated on the time peak in Figure 15.
+Candidate events for a-decay to the ground state of '5O are outlined
+in blue in the lower panel and plotted in blue in the upper panel,
+while candidates for p-decay to the ground state of !8F are indicated
+similarly with green. The top pane shows all tritons in black, giving a
+spectrum of excited states in Ne, starting with the strongest peak
+on the nght being the ground state and increasing in excitation with
+decreasing channel number. One 4N state, 1.¢. 3C@He,t)3N*(p)#C,
+is the strongest contaminant and is citcled in black in the lower
+panel. (Data from 1* July run.)
+
+49
+
+
+
+I prt
+
+1000 \
+
+100 f
+10 i |
+
+—
+
+i
+100 150
+Time (2.5 nsec/ch)
+
+Counts
+
+i pital
+
+Figure 15: Time spectrum, summed from all channels in YLSA. The
+black spectrum is plotted for all "Ne events, and the blue spectrum
+is plotted for all kinematically selected candidate events for 'F,,.
+(Data from 1* July cun.)
+
+4.4. Extraction of Branching Ratios
+
+4.4.1. Angular Distribution Theory
+
+When the tritons which tag a particular state in Ne are selected at roughly 9=0°, the analytic
+forms of the possible angular distnbutions are greatly simplified, since only the m=0 substate
+of the orbital angular momentum may be populated at 0°. The simplest example to consider
+here for denving possible angular distributions is the breakup of a "Ne excited state into
+"O.. +O, because the « and "O have spins of 0° and 1/2 respectively . It takes the form
+
+[Satchler 1980]:
+50
+
+
+1/2 2
+
+W(0)= S Py »
+
+M=-J m=—-1/2
+
+(4.2)
+
+where Py=p.s is the population of the 4-substate of the resonance. The fits are restricted to
+Ms3/2 because the "He beam, 'F target and °H ejectile all are spin 1/2 and the selection of
+m=0 for the orbital angular momentum mentioned above. The angular distributions of the
+decay @’s are fit with (4.2) using I'./T (the overall scale) and the pay as free parameters, with /
+(the orbital angular momentum of the decay channel) set to the minimum possible value for
+
+coupling to the |* of the "Ne state.
+
+In the case of "Ne" -> °F, +p, the %2" spin of the proton adds some more complexity.
+
+Now there are two possibilities for the channel spin, s, the total spin of the two decay
+products. Since the “F has a spin of 1°, the two possibilities for s are 1/2° and 3/2*. The
+angular distribution is calculated as follows [Ferguson 1965; Noé, Balamuth et al. 1974]:
+
+W(@)= > A,P,(cos@) (4.3)
+
+k=0,2,...
+
+where Pris the th order Legendre polynomial, and the coefficients are given by:
+
+J J k\Yi | k\|l J Ss
+A, = kisM 4,4
+k 2 PuPsfCd s. {y _M lo 0 ae ] i (4.4)
+
+and
+
+f (JklsM) =(-)°™ (2.7 +1) (2k +1)(2141) (4.5)
+
+The last factor of equation (4.4) is the Wigner 6] symbol for coupling 3 angular momenta,
+while the preceding two factors are Wigner 3] symbols for coupling 2 angular momenta. // is
+the total spin of the decaying "Ne state. py is the probability of populating the M-substate of
+the resonance, and p, is the probability of populating a particular channel spin, s. The
+
+minimum value of angular momentum, /, which couples the outgoing particles to the "Ne
+51
+
+
+state is chosen. Because states are isolated and assumed to have definite parity, only even
+
+values of k have A, # 0, giving W(@) symmetric about 90° [Noé, Balamuth et al. 1974}.
+
+When the spin and parity of the "Ne state are known, expressions (4.3) through (4.5) are fit to
+the angular distribution with py; and ps as free parameters. When nothing is known about the
+spin or parity of the state, a fit to expression (4.3) is performed, using the A, as free
+
+parameters.
+
+4.4.2. Anguiar distribution fitting
+
+Events that pass through the kinematic and time gates described in §4.3 were used to produce
+focal plane spectra corresponding to events where a decay was detected in one of four angular
+bins in YLSA (strips 0-3, 4-7, 8-11, and 12-15). Background spectra were also produced for
+each of the angular bins, using the gates drawn on the flat background outside the time peak
+(see Figure 15). Sections of full triton spectrum were then fit using g/3’. All peak parameters
+other than intensity and a constant background term were fixed to the results from the full
+
+spectrum, and then fits were performed on the coincidence and background spectra.
+
+Using the Monte Carlo simulations described earlier to define the mean Ocy, and efficiency of
+each of the four bins, a spreadsheet was used to calculate dn/dQ as a function of bin,
+normalized such that when fit with an angular distribution, integration over @ directly yields
+the branching ratio. This was done for YLSA simultaneously for each of four datasets. The
+E,=5.351 MeV state in Ne is known to be a Ys" state which decays 100% by an « to the
+
+ground state of "O. The decay for this state is predicted to be isotropic using the machinery of
+equation (4.2):
+
+(f1si/astyy,f +\(tiguitsyy,f +[(4140) 42)
+
+nie
+a
+——
+cs
+cS)
+
+Substituting in the Clebsch-Gordan coefficients and the Yim‘s gives:
+
+1 The program gf is part of RadWare, a software package developed by David Radford for interactive graphical analysis of y-
+ray coincidence data. See http: //radware.phy.oml.gov/ for more information.
+
+52
+
+
+W (@)= = (00s? O+sin’ @+sin? 6+cos” 7) = = (4.7)
+
+This distribution and all other distributions derived from equation (4.2) sum to unity when
+integrated over all angles. The only free parameter in equation (4.7) is the overall scale (not
+shown), which is equal to T,/f with our choice of units. For E=5.351 MeV, [./T is extracted -
+this way; the resulting I",/T is less than one and is a function of the hardware tnggering used
+for the experiment. Because of this, all angular distributions were renormalized using the same
+factor that would be necessary to correct our measured E,=5.351 MeV branching ratio to
+100%. The general agreement of the branching ratios extracted using this procedure with
+previously measured values is considered evidence that this procedure is valid and insensitive
+to excitation energy in “Ne. The loss of efficiency versus trigger type is listed in Table 5 with
+
+details given in §3.8.
+
+For each resonance and decay channel, the steps taken in the previous paragraph result in 4
+data points, each with a 6, and a dn/dQ with associated error bar. Mathematica 4.1'
+worksheets were used to fit to equation (4.2) or (4.3), as appropnate. In the case of E.=7.500
+MeV, nothing was known about the spin or parity of the state, so equation (4.3) was simply
+
+used with the A;as the free parameters.
+
+In the following two sections where the analysis of specific resonances is detailed, any
+discussion comparing the resulting branching ratios to other branching ratio measurements is
+
+delayed until the next chapter.
+
+4.5. Branching ratios above the a-threshold (E,=3.529 MeV)
+A detailed example of the fitung with Mathematica is given in Appendix B.
+
+4.5.1, E.=4.379 MeV
+The lowest state for which it was possible to unambiguously extract a branching ratio from my
+
+data was the 1020-keV a-resonance (E,[/"Ne]=4.549 MeV, see the next subsection and Figure
+
+1 See http://www. wolfram.com/products/mathematica/ for details.
+53
+
+
+2). For the resonance below this, E,,=668 keV (E,=4.379 MeV), the signal was very close to
+
+tc
+
+the energy threshold for the true coincidence events. Applying isotropic assumption to the
+data would yield 0.010(12) for the branching ratio. In addition, the efficiency was highly
+uncertain, due to energy threshold effects in YLSA. Since the energy calibration of YLSA was
+performed using 5-9 MeV a’s, the extrapolation to low energies was uncertain. The actual
+energy threshold is somewhere between 250 and 500 keV in YLSA. This range is exactly what
+Monte Carlo simulations predict for deposited c-energies from decay of the 4.379 MeV state.
+Therefore, a further 50%(£25%) reduction in efficiency is estimated, resulting in an estimate
+for [/T of 0.018(25). A 68.27% confidence interval is inferred to be 0.003SI,/TS0.043
+
+[Feldman and Cousins 1998]. This is consistent with past measurements.
+
+4.5.2. E.=4.549 MeV
+
+The state at E.=4.549 MeV (E,,=1020 keV) has an angular distribution in (He,a)
+experiments that indicates /=1 in a DWBA analysis. Because “Ne and *He have 0° ground
+states and “He has a 1/2” ground state, the scattering data mean J" must be 1/2’ or 3/2.
+Measurement of the isospin-mirror capture reaction, "N(@,y), show the two corresponding
+resonances at E,{F]=4.550 and 4.556 MeV to have J*=5/2" and 3/2 respectively [Magnus,
+Smith et al. 1987]. Since both the 4.549 MeV state in "Ne and the 4.556 MeV state in F y-
+decay mainly to the 1/2 member of the ground state triplet, they have been assumed to be
+isospin mirror states [Davidson and Roush 1973]. Similarly, the same study showed that both
+the 4.600 MeV state in "Ne and the 4.681 MeV state in °F decay primarily to the 5/2°
+
+member of the ground state tnplet.
+
+Because of the y-branching information, a J” = 3/2 ([=2) assumption is adopted here, and fits
+were performed to the angular distubution of a-decays seen for the E,=4.549 MeV state. The
+minimum °/v=0.43 (v=2), and the corresponding fit curve is shown in Figure 20. The
+contours enclosing the 68.27% and 90% confidence regions (Ay’=2.30 and 4.61, respectively)
+are shown in Figure 16. From Figure 16, [,/T =0.0453. The other parameter, P12, is totally
+unconstrained by the fit at a 68.27% confidence level. The error bars are asymmetric due to
+the strong anti-correlation between [,/T and p12, which is itself due to a combination of low
+
+54
+
+
+:
+Og) |
+Po |
+VA
+1 | \
+0.3 | | \
+| \
+p | | | VA
+1/2 | \ \\
+02 \\ uN ‘
+SON
+0.4 | \ \ OS
+
+Figure 16: The E,=4.549 Mey confidence fgions for the fit
+patameters. The best fit Coordinates are marked by the cross, The
+
+35
+
+te |
+
+Se nee eeee emt
+
+ay one
+[ we
+| / ™,
+t m
+| a
+0.2 | | NS
+. \ / NN N
+\ — a
+\ _— NN
+\ NS
+0.15 \ \ 4 ‘ s. .
+\ \ 1 \ N
+a \, \,
+Pir \ \ \ \
+0.1 \ ie \
+NN — }
+SS oN /
+— LA
+0.05 oN
+9)
+
+0.15 0.16 0.17 0.18 0.19 0.2 0.21 0,22
+rr
+Figure 17: The Ex=4.600 MeV confidence regions for the ft
+parameters. The best fit coordinates are marked by the cross. The
+
+inner and outer contours are the boundaries for the 68.27% and
+90% confidence levels, respectively.
+
+4.5.3. E, = 4.600 MeV and 4.635 MeV
+
+The J"=5/2* assignment for the 1071 keV resonance (E,=4.600 MeV) is corroborated by its
+measured y-decays; the primary y-decays are to states known to have J"=5/2* (9045% of y’s)
+and 3/2° (10£5% of y’s) [Davidson and Roush 1973]. The x° surface for the fit is shown in
+Figure 17. The best fit was obtained for [y/T= 0.1867) os) and py2= 0.14730 with y?/v=1.9.
+The best-fit curve is shown in Figure 20. The value determined here is significantly lower than
+previously measured values (see Table 4). This, along with the fact that this peak is not
+
+resolved from the 4.635 MeV state, means that the measurement should possibly not be
+
+trusted for this state.
+
+The 4.635 MeV state (E,,=1106 keV) has been well established as a J"=13/2* (/=7) state,
+which rules it out as a contributor to the “O(a,y) reaction rate due to its high centrifugal
+
+barrier. Our data shows [,/T =0.036(20) if one assumes isotropy; this is much higher than one
+56
+
+
+would expect due to the suppression from the centrifugal barrier. This state is not resolved
+completely from the 4.600 MeV state, so it cannot be ruled out that contamination resulted in
+the decay counts. In fact, both resonances’ branching ratios differ from expectations in the
+direction one would expect if they are contaminating each other due to being unresolved.
+Therefore, no claims are made here about measured branching ratios of the E,=4.600 MeV or
+
+E,=4.635 MeV states.
+
+4.5.4. E.=4.712 MeV
+Based on excitation energy alone, the E,=4.712 MeV state in "Ne (E,,=1183 keV) is
+
+tentatively identified with the J"=5/2 E,=4.682 MeV state in "F (Davidson and Roush 1973].
+
+The x’ surface for the fit is shown in Figure 18. The best fit was obtained for [,/T= 0.687913
+
+and p12= 0.337515 with y°/v=0.37. The best-fit curve is shown in Figure 20.
+0.6 fa
+0.5 || ON
+| ( -~ NS
+\ | SN
+O41 \ \ SS
+Pin \ \ \\
+PAA YON
+a NA \\
+~~
+NN — / \
+0.2} So
+Ne y
+0.5 0.55 0.6 0.65 O.7 O75 O.8 0.85
+CA
+
+Figure 18: The E,=4.712 MeV confidence regions for the fit
+parameters. The best-fit coordinates are marked by the cross. The
+inner and outer contours are the boundanes for the 68.27% and
+90% confidence levels, respectively.
+
+57
+
+
+4.5.5. E.=5.092 MeV
+
+The J"=5/2° character of the E,=5.092 MeV state in "Ne (E,,,=1563 keV) is well established
+(Fortune, Bishop et al. 1979; Tilley, Weller et al. 1995]. The x’ surface for the fit is shown in
+Figure 19. The best fit was obtained for T,/P=0.76 30) and pi2= 0.30%} %5- The final fit
+
+yielded a x°/v statistic of 1.32 (see Figure 20).
+
+0.4 | a —
+
+0.35 :
+
+0.25
+
+0.7 0.75 0.8 0.85
+rv
+
+Figure 19: The E,=5.092 MeV confidence regions for the fit
+parameters. The best-fit coordinates are marked by the cross. The
+immer and outer contours are the boundaries for the 68.27% and
+90% confidence levels, respectively.
+
+58
+
+
+0.03 -
+| E =4549 keV /E,=4600 keV T
+
+2 [a0
+8 0.01 - 4
+
+0.004
+
+0.15 - i
+
+F =4712 keV T 1 E =5092 keV
+
+~ * | ; * .
+7 j i
+& 1 4 * To-
+@ 0.10+ nr. cae 4 La
+3 t. t | 1 Te i
+= oé Lot j
+8 0.054 a :
+a 1
+rs
+ao)
+
+0.00
+
+100 110 120 130 140 150 160 170 180 90 100 110 120 130 140 150 160 170 180
+Sou ( Oy 0
+
+8
+
+Figure 20: Angular distributions of decay o's below the proton
+threshold. The blue curves ate fits to equation (4.2).
+
+4.6. Branching ratios above the proton threshold (E,=6.411 MeV)
+
+The angular distributions discussed in this section are shown in Figure 26 along with their
+best-fit curves. The lowest state for which proton branching ratios could be measured was the
+E,=7.070 MeV state, due to kinematics and the energy thresholds in YLSA. The two states
+lower in excitation therefore were only analyzed for I,/T. All quoted resonance energies in this
+
+section refer to “F+p resonances.
+
+4.6.1, E.=6.742 MeV
+
+The 6.742 MeV state (E_,=330 keV) is thought to have J"=1/2 or 3/2 due to the /=1
+character of its °Ne(He,c) angular distribution [Garrett, Middleton et al. 1970]. A comparison
+of fits to the a-decay of this state using these assignments is shown in Figure 26. The J°=3/2
+fit clearly does the better job, having a x”/v statistic of 1.96 versus 13.3 for the J"=1/2 fit.
+
+59
+
+
+g10.22
+
+Besides the total area, the only free parameter is p12, with a best fit value of 0.587,15 (see
+
+Figure 21a). Since this lies outside the allowable range of 0-0.5, the best fit ts found for
+
+P17=0.5, and a new confidence region is found (see Figure 21b). The final result fit was
+
+[T/T = 0.88875 935 with p2>0.44 at a 68.27% confidence level.
+
+0.8
+
+Pip
+
+9.5
+
+4
+
+AN o.8 on N Cp \ %
+‘ ",
+WN a
+WON .
+\ \ ‘. _ x s
+\ . ‘ ‘ \ ‘
+~ 3.44 a \ . \ a
+SAAN . \
+NG % \. \
+SON SO KOON
+mn SA ne \
+. \ oN s \ N
+‘ “ AOS, 4 ‘ se \
+SS SS 1 0.46 .. —
+%, ‘, ‘,
+SOSA _ _
+aN as NN NA. — \
+SONS. \ \
+“SS 2? SS aa _ se
+a ne 0.44 £ a
+an = . NS
+ON, aN NS
+NS * sy
+= arn 7 ~
+SE N
+oo) 0.42 — .
+_.__}
+
+0.5
+
+0.6
+
+0.7 0.8 0.8 i 0.85 0.875 0.9 0.925 0.95 0.975 1
+
+Figure 21: ‘he E,=6.742 MeV confidence regions for the fit
+parameters. Circles mack the best-fit coordinates. The inner and
+outer contours are the boundanes for the 68.27% and 90%
+confidence levels, respectively. (a) The left panel shows the initial fit,
+which resulted in a non-physical value for p12. The physically
+allowed values are below and to the left of the lines. (6) The nght
+panel shows the confidence regions obtained by not allowing
+p1/2>0.5.
+
+Comparison of the isospin-mirror reactions “Ne(d,t) and *Ne(d,"He), as well as “O(Li, He)
+and “O(Li,t) support identifying this state with the J"=3/2 state at E.=6.787 MeV in °F
+[Utku, Ross et al. 1998]. Studies of "C(°B,t) and ?C(°B,He) at WNSL support this
+
+assignment as well |Lewis, Caggiano et al. 2002). ‘he fit to data shown here, when viewed in
+
+light of the other studies, may be viewed as a confirmation of the J"=3/2 character of the
+
+E,=6.742 MeV state. A direct measurement of the “F(p,a) resonance strength for this state
+
+was performed recently [Bardayan, Batchelder et al. 2002], which assumed J“=3/2' and T',=2.7
+
+keV (from the known I, for “F and the assumption of identical single-particle reduced
+
+60
+
+
+widths). They reported I°=2.22(69) eV, which we may interpret as meaning [’,/T=0.9992(5)
+(statistical error only), which is marginally consistent with the present measurement and
+
+completely consistent with the earlier measurement [Utku, Ross et al. 1998}.
+
+4.6.2. E.=6.861 MeV
+
+The E,=6.861 MeV state in Ne (E,,=450 keV) is believed from the study mentioned earlier
+[Utku, Ross et al. 1998] to be the isospin analog of the J"=7/2 E,=6.927 MeV state in “F.
+Assuming this, a fit to equation (4.2) was made, and the confidence region for the fit
+
+parameters is shown in Figure 22. The best fit value was ,/P=0.925"} 03. corresponding to
+
+Pin= 0.4767) ox . The goodness-of-fit statistic was 7°/V=0.38.
+
+0.52
+
+0 . 5 f “ ~~
+
+Pir |
+
+\ NU /
+“ — a
+
+0.88 0.9 0. 92 0.94 0. 96
+rv
+
+Figure 22: The E,=6.861 MeV confidence regions for the fit
+parameters. The best fit coordinates are marked by the cross. The
+inner and outer contours ace the boundaries for the 68.27% and
+90% confidence levels, respectively.
+
+61
+
+
+4.6.3. E,=7.070 MeV
+
+The E,=7.070 MeV state in Ne is very well studied, most notably in the high precision direct
+measurement of “F(p,p) and “F(p,a) at Oak Ridge National Laboratory [Bardayan, Blackmon
+et al. 2001]. It is clear from this and other direct studies [Coszach, Cogneau et al. 1995; Rehm,
+Paul et al. 1996; Bardayan, Blackmon et al. 2000; Graulich, Cherubini et al. 2000] that ]"=3/2",
+making this an /=0 resonance for ““F(p,x) reactions. Likewise, a-decay of the state has an /=1
+angular distribution. For the proton decays with /=0, only a spin channel of 3/2” and k=0
+yicld non-vanishing coefficients in cquation (4.3), so the angular distribution formula is
+isotropic. A simultaneous fit to the a-decay and proton decay data was performed assuming
+D+Dy=1. This is justificd because [’, is cstimated using known widths in the isospin mirror
+”F to be around 1 eV, orders of magnitude below the width of 39 keV [Utku, Ross et al.
+1998]. Fitting both curves simultaneously in this way gives a much better constraint on
+possible shapes for the [./{ angular distribution, and lowers overall branching ratio
+uncertainties. The fit (see Figure 23) had y’/v=1.85 (v=6) and yielded p;2=0.258+0.025 and
+T/T= 0.371 pero (or Pa/T= 0.62935" if one prefers), in agreement with the Oak Ridge result
+
+of [,/T=0.39+0.02.
+
+— ta
+——
+
+0.29 aa j
+2.26 4 a“ a 4
+0.21 a J
+0.26 } 4
+oO
+Pin ° /
+
+9.25 / y
+7
+0.24 f as
+
+9.35 0.36 0.37 0.38 0.39 0.4
+
+Figure 23: The E,=7.070 MeV confidence regions for the fit
+parameters. ‘l'he best fit coordinates are macked by the smallest
+ellipse. The larger contours are the boundaries for the 68.27% and
+90% confidence regions.
+
+62
+
+
+4.6.4. E,=7.500 MeV
+
+The E,=7.500 MeV state in "Ne (E,.=1089 keV) was the highest excitation for which a
+calibrated energy was possible. An isospin mirror for this state has not yet been identified in
+°F, nor has any measurement restrained its spin or parity. Looking at the possibilities in °F,
+there are four states in the region with no identified analog: 7.364 MeV (1/2+), 7.540 MeV
+(5/2+ or 3/2), 7.56 (7/2+) and 7.59 (5/2+). Due to this uncertainty, the & and proton decay
+
+angular distribution data were fit to (4.3) with the A; as the free parameters. The results are
+listed in Table 6 and the confidence regions for the fit parameters are plotted in Figure 24 and
+Figure 25. In section 4.5.3, it was decided that only resolved peaks were trustworthy for
+branching ratio determinations. This peak was unresolved in our experiment from a higher
+
+lying state at E.=7.531 MeV [Utku, Ross et al. 1998}, so the result is discarded in Table 7 and
+
+Table 8.
+Table 6: Results of fitting to the decay angular distribution data for
+Ex=7500 keV. The asymmetric error bars on fit parameters were
+made symmetnic by setting them to the larger of the upper and lower
+error bars in order to calculate the uncertainty in the branching
+ratios.
+Ao A, Ag x? (v=1) Branching
+Ratio
+T/T 0.012+0.004 | 0.021+0.010 | 9.017% | 0.165 0.18+0.06
+r/v 0.057+0.007 | 0.065% | -0.01£0.04 | 0.074 0.8640.12
+
+63
+
+
+!
+6.08 om (— ae | i |
+cs a, os, i om \ ON
+O05 _ omy lf ON \ \ NN |
+\ ~ S ° \ \ ON ~ | \ SS —
+C.G7 N _ ae Q
+ao art Gs WON, 0 4 wy 4 KO, - LN :
+A OE SS “ ss _ 0.01 . \ < \ \ | A \ \ > S i
+0.06 SS. \ ‘ 4 SS : 0.02 aN ee
+' ow sy 70.02 a \ ; N . \\
+oe ee, 7 Ost Me a ' i
+0.8 os ) Soo i 4.04 No) il
+3 Ae LA eg oO, Are ew mse i Diaretl f
+DA REE OEE IESE ee Oe “ he Se a LL 0.05 OWES 0.06 ONES CLOT. .08
+A, Ao A,
+Figure 24: The E,=7.500 MeV confidence regions for the
+parameters of the fit to the proton decay data. Each plot is a
+projection taken at the best fit value for the missing 34 parameter.
+The best fit coordinates are marked by the cross. The inner and
+outer contours are the boundaries for the 68.27% and 90%
+confidence levels, respectively.
+o.02
+0.08 — 0.01 __
+\ — a 0.08 Com
+0.03 ag ra) me s.
+KA OS IOS oN
+0.005 \ " aN \ ~
+EN on en \ \
+0.0 * y
+A, SY YY, A, ox G A, ste i \
+0,015
+SK) \ om as -0.08 ~~ \
+0.0} .
+ND om SY)
+0.006 0.04
+0.05
+0.06 ¢<.09R O02 0.012 O.016 0.016 O.018 0.008 famed s 0.C12 0.014 0.016 0.05 0.01 6.035 0.02 0.025 G.09) (G.055
+
+A,
+
+Figure 25: The Ex=7.500 MeV confidence regions for the
+parameters of the fit to the alpha decay data. Each plot ts a
+projection taken at the best fit value for the missing 34 parameter.
+The best fit coordinates are marked by the small central ellipses. The
+inner and outer large contours mark the boundaries for the 68.27%
+and 90% confidence levels, respectively.
+
+Ay
+
+
+Table 7: Summary of branching ratio measurement results. The error
+bars give the limits of 68.27% (16) confidence intervals. Above the
+proton threshold (E,=6.411 MeV) the quoted resonance energies are
+proton resonance energies. The 659 keV proton resonance
+branching ratio comes from a simultaneous fit of proton and a-
+decays subject to Pgtlp=P.
+
+F.. [Mel] | E,, [keV] Io/T
+4,379 850 0.01 Ce
+4.549 1020 0.04303
+4.712 1183 0.68793
+5.092 1563 0.767) 33
+6.742 330 0.888730")
+6.861 450 0.9257F oss
+7.070 659 0.629730,
+—" E 26742 keV T/T ; F,=6861 keV TF
+0254]... were fit 7 Fit assumes S272 = ,
+4s + SERIF fit A
+oy 0.20 + Y
+3 7
+s 0.15 4 eo “
+a 0.104 . _ er ; &
+3 0083 : 4 ” |
+0.12 5 7 a
+| €=7072 kev E,=7500 keV x
+ae nas yp ee Py ae
+2 “ Fits assume J°=3/2" 1 a“ *
+a ™ a =
+- eee |
+¥ aeees
+2 aoe 4 x ry i ae . ¥ a i
+
+T t T T T T T T 1 Tt weer t v —T-— ee
+oo 109 #10 120 ma 140 iH 186 170 10 © 100 10 120 10 140 150 160 1% 160
+
+Figure 26: Measured decay angular distributions above the proton
+threshold. Red curves are fits for @ decays, and violet curves are fits
+for proton decays. All curves are fits assuming a certain spin and
+parity, except for the curves for E,=7500 keV, which ate simple fits
+to Legendre polynomuals.
+
+65
+
+
+Chapter 5
+
+Chapter 5: Discussion and Conclusions
+
+5.1. Comparison to prior results
+
+5.1.1. The standard approach
+
+The results from the previous chapter are shown along with other reported measurements in
+Table 8. The first five columns of ‘Table 9 show weighted averages of the measurements, with
+asymmetric error bars treated as described in the troduction to the Review of Particle Physics
+
+[Particle Data Group 2002]. Disagreement of the measurements is defined here as the
+
+following condition:
+P(y? > c?)< 0.10 (5.1)
+where
+2_~+ (H i — 41 y
+c= 2, x (5.2)
+
+is assumed to be distributed as a 7’ distribution with N-/ degrees of freedom, and the Ho;
+are the individual measurement values. The unplicit assumption ts that the reported results are
+describing normal distributions with mean H; and standard deviation oj. All reported
+
+measurements in Table 8 are in agreement according to relation (5.1).
+
+With the branching ratio measurements, there are definite physical boundaries on the allowed
+values they may take. They must lie in the interval between zero and one, inclusive. Any
+
+measured value (or average) that doesn’t meet this condition is highlighted in red in Table 8.
+Here, this is arbitrarily defined as H,/o, $1.645 or (1-4, y/o, < 1.645, ie, no more than
+
+% of the tail of a Gaussian of mcan H, and variance o7 may reside in the non-physical
+
+region.
+66
+
+
+Table 8: Measured values for branching ratios in Ne. States where
+only limits have been measured are ignored. The values in the last
+column are the presently measured values listed in Table 7. Table 2
+and Table 4 give more detailed information about the sources of the
+results in the other columns. Results that have error bars implying
+greatcr than 5% probability lics outside the physical region arc
+highlighted in ced.
+
+E. (MeV) Channel Magnus, et al. Lairdet al. Rehmetal. Davidsetal. Utkuetal. Bardayanetal. This Thesis
+
+0.01870 |
+4379) a9 004440032 0.016+0.005 | en |
+0.040"
+4,549 rf 0.0740.03 0. 164).04 pe 20.03
+06g!
+4.712 a 0.822018 0.8540.04 nae
+0.767305
+5.092 2 0.9050. 00 } S4th9 0 804+0 10 0, 904-0 06
+| rs |
+6742 1.0420,08 0.888 cso |
+0.925723
+6.861 a (6.960.08 0.035
+7,070 a 0.64+0.06
+0.020
+7070 p 0372004 0392002 93 7Loas
+
+5.1.2. An alternative Bayesian approach
+A method 1s needed for consistently averaging discrepant data or for interpreting results that
+are too close to physical boundaries for the usual interpretation. One method that will be used
+
+here is rooted in Bayesian statistics, and was suggested in Unsolved Problems in Astrophysics [Press
+1997]. The results of experiments have already been defined as H;t+o; in Equation (5.2),
+denoted as H; because they may be considered a set of Aypotheses for the true value. They will
+
+also be collectively referred to as the data, D.
+
+The probability of a hypothesized true value, Ho, may be written as
+
+P(H,|D)= > P(Hypv¥|D) (5.3)
+
+where p is the “community-wide probability of doing a correct observation” [Press 1997], V is
+a vector of zeros and ones denoting which of the expenmments are right (1) and which are
+
+wrong (0). The notation, P(A|B), means the probability of A given that B is true, and P(AB)
+
+67
+
+
+means the probability of A and B being true. Equation (5.3) makes use of the fact that each
+complete hypothesis, H, pV , is disjoint from the others and that all such hypotheses form an
+exhaustive set of possibilities. The method to be described is called Bayesian because it uses
+
+Bayes’s theorem to convert data and explicit prior assumptions into posterior probability
+
+distributions. Bayes’s theorem may be stated as
+
+P(B| A)P(A)
+
+P(A|B)= PCB)
+
+6.4)
+
+To simplify computation, the denominator may be ignored, turning the relationship into a
+proportionality and requiring distributions to sum to unity. Using Bayes’s theorem and the rule
+for calculating P(AB), which 1s P(AB)=P(A)P(B\A), we may arrive at
+
+P(H,|D)« )/P(D| Hop¥)P( Ho) P( P| Ho) P(# Hyp). (5.5)
+
+For the second term, the prior distribution for Hp, we assume it’s equally likely for Ho to take
+
+any value between zero and one:
+P(H,)=0(H,(1-A,)) (5.6)
+where ©, the Heaviside unit step function, constrains the branching ratios to physical values.
+
+The quantity p describes the accuracy of the experimenters’ assigned error bars, and it is
+assumed that its probability distribution is independent of Ho, so P(p| Hp) is replaced by P(p).
+We assume complete ignorance of p, and so assign P(p)~U/(0,1), the uniform distribution
+between zero and 1, or P(p)=/for values between zero and one, and zero outside that interval.
+Using the same arguments, ¥ is also assumed independent of Hg, so the last term of (5.5) may
+
+be replaced by P(V| p), which is just
+
+[TI 10-2) 6.7)
+
+val v=
+
+68
+
+
+for a given particular choice of ¥. P{D| H, pv) is the probability of our data given V , which
+
+experiments are nght and which are wrong, and also given particular values for p and Hp. It 1s
+
+modeled as [Press 1997]:
+
+P(D| Ayp*)=[] P(A) [Px (40)
+¥, =] v,=0 (5.8)
+Py, ~ N(H,,0; ),Pa: ~ NHS")
+
+é
+
+where N(uz o ) is a Gaussian with mean ps and variance o*. S is a “large but finite number
+characterizing the standard deviation of ‘wrong’ measurements (e.g., plausible range in which a
+wrong measurement could have survived the refereeing process)” {Press 1997]. S is given a
+
+more precise definition when this method ts applied in the next section.
+
+Pulling formulas (5.5) through (6.8) together, we get a calculable expression for the posterior
+
+distribution of Hp:
+
+P(H, | D)« O(H, (mf (Toran) (T]0-2)e. ))] (5.9)
+
+It can be simplified for easier calculation by performing the sum over V. in advance:
+P(H,|D)<O(H, (1-H, )far[ TF (Hy) +(1- Pp) Fe (H)] (6.10)
+0 f
+
+Normalization is obtained by demanding an integral over Hp to sum to unity. The method also
+allows for calculating the probability that a particular measurement is good, given the weight of
+
+evidence of the other measurements. The procedure is similar. Start with the relation:
+
+P(¥|D)= > P(Ayp¥|D) (5.11)
+
+Hop
+
+which is the probability of a particular v , given the data. The same arguments that led to the
+proportionality relation (5.10) give the following:
+
+69
+
+
+¥,=0
+
+P(¥| Dy x {fart T] pe, () | EJo- P) Px, (Ho ) (5.12)
+
+where the step function in (6.6) is used to define the limits of integration. The probability of a
+particular measurement, i, being good is obtained by calculating and summing (5.12) for all Vv
+with i=1. Dividing this by the sum over all v will provide the normalization. This last sum
+may be simplified by replacing the integrand in (5.12) with the integrand in (5.10), which turns
+it into the expression for that sum. By calculating (5.12) for the case of ¥ =0, none of the
+experiments being correct, we obtain (after normalization) a confidence level for the average.
+That confidence level is the probability that none of the experiments 1s correct. Ideally this
+
+would be a small number below 5%.
+
+Finally, one may obtain the postenor distribution for p very easily from the expression:
+P(p|D)= 3 P(Hypi| D) « fat, 1 pP, (Hy)+(1- p) Py (4) 6.13)
+Hy. 0 1
+
+easily derived by the same procedure that yielded (5.10) and (5.12).
+
+5.13. Application of the Bayesian approach
+
+Before applying the approach given in the previous section, a choice for J in equation (5.8) is
+needed. The method is fairly robust, giving similar results for any reasonable choice. It was
+decided that “plausibly surviving the refereeing process” would be defined as follows: S is
+assigned as the maximum reported error bar in the data or as twice the standard deviation of
+the H;, whichever was greater. The standard deviation was calculated without considering the
+error bars, te., it was just the scatter in the values. For the E,=5.092 MeV state, the
+d(*Ne,”’Ne)p measurement of By=1.8(9) [Laird, Cherubini et al. 2002} was left out of this
+
+analysis, because of its much lower precision relative to the other measurements.
+
+The best estimate, the mean of the posterior distribution, is easily found by integration. For
+quotable “1-sigma” error bars, the points on the postenor distributions for Hg were found that
+
+gave tail probabilities of 0.1587 (Le., an interval containing the same 68.26% probability as
+
+70
+
+
+between £16 on a Gaussian). In the case of E,=6.742 MeV, (1- Ly, ) |"oy "<1.645, so a
+
+68.26% confidence lower limit was suggested instead.
+
+25 > 7.070 MeV proton i
+
+20 + 4.379 MeV alpha
+
+6.861 MeV aipna
+6.742 MeV alpha ‘
+
+15 4
+
+4.549 MeV alpha 5.092 MeV al .
+
+tf
+
+10
+
+Probability Density
+
+sere”
+
+.
+et gm
+oe ee peel Se 8 ee
+
+0 0.2 0.4 0.6 0.8 1.0
+Branching Ratio
+
+Figure 27: Bayesian posterior probability distributions calculated
+from the data in Table 8 using formula (5.10). The distributions are
+normalized so that each sums to unity. If one accepts a Bayesian
+interpretation as valid, i.e. that measurement results make a
+statement about the likelihood of the actual value of a measured
+quantity, then the results of the procedure described in these
+
+sections give these probability distributions for the values of the
+branching ratios.
+
+71
+
+
+Table 9: Results of averaging the data in Table 8.The 34 column
+gives the result of the standard least-squares method of averaging,
+with the 7? statistic in the next column. The tail probability for the
+7¢ disteibution is given in the 5% column. The value inferred using
+the Bayesian method described in this chapter is also given along
+with the probability that all the given measurements have
+underestimated error bars.
+
+E, (MeV) Channel Average rane P-value Bayes Avg. Bayes P
+
+4.379 a 0.017+0.004 0.38 0.68 0.03440.020 0.30
+4.549 a 0.0963. 1.95 0.14 0.1040.04 0.19
+4.712 a 0.834005 0.91 0.40 0.805% 0.19
+5.092 a 08540.04 0.96 0.24 0.8440.05 0.13
+6.742 Ct 0.9770, 1.68 0.40 >0.89 0.27
+6.861 o 0.93077 0.16 0.92 0.9340.04 0.27
+7.070 p _0.379+0.013 0.26 0.77 0.37840.016 0.18
+
+5.1.4. Discussion
+
+Most of these resulting averages seem very reasonable. In general, it may be observed that the
+Bayesian averages are not very different from the standard averages. They are more
+conservative because the skepticism about the measurement error bars introduced in the
+averaging procedure. All subsequent discussion will refer to the results from the standard
+
+method of averaging.
+
+The error bars on the present measurement represent a slight improvement over the
+previously reported "F(He,t) coincidence measurements [Magnus, Smith et al. 1990; Utku,
+Ross et al. 1998]. Recently reported measurements through different reaction channels have
+already reported better precision, though [Bardayan, Blackmon et al. 2001; Rehm, Wuosmaa et
+al. 2002; Davids, van den Berg et al. 2003; Rehm 2003]. The precision of the present
+measurement could have been much improved by the addition of charged particle detectors
+near 0,,,=90°, because of the additional efficiency as well as better constraints on the angular
+
+distribution fits.
+
+72
+
+
+The measurement result reported here for the E,=6.742 MeV state, as mentioned in §4.6.1,
+should be considered in light of the recent direct measurement of I’, at Oak Ridge National
+Laboratory [Bardayan, Batchelder et al. 2002]. It is wise in this case to abandon statistical
+
+arguments and defer to the result of the direct measurement, which with any reasonable values
+T, and Ty inferred from the mirror for this state yields P,/[~I/T~10° [Utku, Ross et al.
+
+1998). Even if the direct measurement erred by an order of magnitude, C/T must be within
+
+10° of unity.
+
+The [',/T ratio inferred for the E,=6.861 MeV state ts inconsistent with properties inferred
+from the mirror nucleus, °F. Reasonable values for Tg, I’, and Ty inferred from the mirror
+give T,/[~10°, P/[~10° and P/P~1 [Utku, Ross et al. 1998]. There is also a previously
+measured upper limit of T,/P'<0.025 [Utku, Ross et al. 1998]. The average value for the
+
+measurements of [’,/I is over 20 below the expected value, with most of the discrepancy
+
+resulting from the present measurement.
+
+The resonant “O(a,y) rate has been calculated for the average values given in Table 9 and
+
+using the I’, for the states as given in Davids et al. [Davids, van den Berg et al. 2003]. The
+result has been plotted in Figure 28. The 90% reported upper limit for the E,=4.033 MeV state
+has been used rather than the 99.73% upper limit which was not given explicitly in their paper.
+
+This upper limit ((,/'< 4.3x10™) has been interpreted as T/T =(2. 15+2.15)x10™ for the
+
+calculation. Figure 29 shows the ratio of the total reaction rate in Figure 28 and a reaction rate
+calculated by taking an average of all results byt the present results. The present measurements
+
+have not modified the reaction rate significantly.
+
+73
+
+
+Log, 9(N,<ov>.[cm3mot'!s"!] )
+
+(N,<ov>)/ (N,<OV>) snitial
+
+|
+wm
+
+4.600 MeV
+
+y ff f 4.549 MeV
+7 ‘( 4.712 MeV
+/ é /
+if /4— 5.092 MeV
+
+f
+
+4.033 MeV
+
+—
+
+[nen Sone neee
+
+Le Drea
+
+4x10° 6x10° 8x10° ix10° 1.2x10°
+
+Temperature [K]
+
+Figure 28: The %O(a,y) reaction rate calculated from the averages
+reported in Table 9. The 90% upper limit of Davids et al. for the
+E,=4.033 MeV state is plotted [Davids, van den Berg et al. 2003].
+
+The F, used in the calculation come from the same paper.
+
+1.410”
+
+m m" rn iL 4. —
+
+410° 6x10" 8x10? ixio? 1.2107
+Temperature [K]
+
+Figure 29: Effect of the new measurements on the 5O(a,y) reaction
+fate uncertainty. The top and bottom dashed curves represent the
+uncertainty in the reaction rate as calculated before incorporating the
+present measurements. The middle solid curve is the ratio of the
+reaction rate shown in Figure 28 with the older rate. The top and
+bottom curves represent oly the uncertainties in the reaction rates
+due to the error bars for T'fV
+
+74
+
+
+
+1.4 x10?
+1
+nay
+A
+SN
+\,
+\
+
+\
+
+ON
+
+CO
+
+eae,
+
+91 MeV
+
+o~ - | | . :
+= 6.742 MeV- —
+oo fiw LY —~ - ;
+an * ia <> ne 3
+t. P _— ao
+ie Dw
+
+& -1 Zt — 2 a
+| O70 Mev- / a 5-698 KAA |
+
+i 7.070 Mev ff mn oT HULU FO ivi Vv
+A —? 7 om _ — —_—
+V3 a a a
+<3 L vi A ; ae = 4
+<
+OD
+'o)
+—
+
+2x10° 4xi0® 6x 10° 8x 10° 1x10?
+
+Temperature [K]
+
+Figure 30: The calculated '8F(p,y) reaction See the discussion for the
+details on the properties used for the calculation.
+
+The resonant and non-resonant “F(p,y) rate has been calculated for the new average value of
+T/T for the E,=7.070 Me¥ state given in Table 9. The rates are shown in Figure 30. The
+properties used for the E,=6.698 MeV state were [.=3.843.8x10° MeV, Ty=0.33 eV and
+[g=220 keV [Utku, Ross et al. 1998; Coc, Hernanz et al. 2000}. [=2.22£0.69 eV, [,=5.5 eV
+and [,=2.7 keV were used for the E,=6.742 MeV state [Utku, Ross et al. 1998; Bardayan,
+Batchelder et al. 2002]. The E,=6.861 MeV state properties are taken from Table 3 [Utku,
+Ross ct al. 1998]. The dircct capture reaction ratc calculated by Utku ct al. is also plotted (Utku,
+Ross et al. 1998]. A comparison between the new reaction rate and one calculated from an
+
+average that does not include the present measurements is shown in Figure 31.
+
+75
+
+
+(N,<ov>)/ (N4<OV>) initiat
+
+O.8F \ a
+_ aa
+
+0.7 - ™ 1
+|
+r 4
+
+0.6 | . j
+
+2.5x10° 5x10" 7.5x10° 1x10" 1.25%10° 1.5x10° 1.75x10" 210°
+
+Temperature [K]
+
+Figure 31: Effect of the new measurement on the '8F(p,y) reaction
+rate uncertainty. The top and bottom dashed curves represent the
+uncertainty in the ceaction rate as calculated before incorporating the
+present measurements. The middle solid curve is the ratio of the
+reaction tate shown in Figure 30 with the older rate. The top and
+bottom curves represent onfy the uncertainties in the reaction rates
+due to the error bars for I,/T.
+
+6, - _ __
+| E,=7.070 MeV tail _| Sum
+E,=6.437 MeV tail
+
+E/=6.742 MeV_ “%
+
+of ne ue beeeeec ee
+
+7 ain -~E_—6,698'MeV
+
+e
+T<3 i rel
+
+o
+Pe,
+w
+~
+‘
+
+Log,)(N,<ov> [cm?mof's"'] )
+ol
+
+5 —|E,=7.070 MeV
+210° 4x10° 6x10° 8x10° 1x10°
+
+Temperature [K]
+
+Figure 32: The calculated 18F(p,a) reaction See the discussion for the
+details on the properties used for the calculation.
+
+16
+
+
+Figure 32 shows a calculated reaction rate versus temperature for “F(p,a). It was calculated
+
+using the same resonance properties as were used to calculate the (py) rate. ‘Ihe tail
+corrections calculated by Utku et al. for the two broad states have also been included [Utku,
+Ross et al. 1998]. The relative errors of the temperature-dependent reaction rate both before
+and after the present measurement are shown in Figure 33. Considering a typical 1.35 M
+ONeMg white dwarf as a nova progenitor, the most important temperature range for
+determining production of “F is about 0.2-0.5 GK (Bardayan, Batchelder et al. 2002]. The
+
+current measurement has made little difference in the knowledge of the reaction rate at these
+
+temperatures.
+a 1.15 + fo Sy ' 7
+= 4! / ‘
+A 1.2 f a wt
+5 / _ 1
+x ‘ lane
+.—- woe
+eee” ” _
+
+iv ee ee ee
+aN \ ees |
+A 0.95 + \ ee |
+Vo 0.9 \ f ;
+— 0.85 5 NN :
+
+2x 10° 4x 10° 6x10° 8x 10° 1x10?
+
+Temperature [K]
+
+Kigure 33: Effect of the new measurement on the '(p,y) reaction
+rate uncertainty. The top and bottom dashed curves represent the
+uncertainty in the reaction rate as calculated before incorporating the
+present measurements. The middle solid curve ts the ratio of the
+reaction rate shown in Figure 31 with the older rate. The top and
+bottom curves represent onfy the uncertainties in the reaction rates
+
+due to the error bars for IJV.
+
+77
+
+
+5.2. Future Directions
+
+Other experiments to explore branching ratios in nuclei of astrophysical interest are planned at
+WNSL. For example, “Al+p resonances in “Si are of astrophysical interest and could
+potentially have their proton branching ratios measured by YLSA. If *Al(p,y) outpaces the B*
+decay of Al in novae, then less astronomically observable **Al (via the 1.8 MeV y-ray line
+following its ground state B’ decay) will be produced. It would be valuable to know the
+branching ratios of the states just above the proton threshold at 5.518 MeV, especially the
+three known states between 5.678 and 5.945 MeV [Bardayan, Blackmon et al. 2002; Caggiano,
+Bradfield-Smith et al. 2002]. Reactions such as “Mg('"B,*Li) are being explored as ways to
+populate “Si in a kinematically favorable way for coincidence detection in YLSA. Alternatively,
+an amount of **Al equal to ~0.15 wi of activity is available and will be deposited to give ~10
+g/cm’ of *Al on a thin carbon foil. This will then be used to perform an “Al(He,t)*Si(x)
+
+coincidence experiment.
+
+Mg is similar in importance to Ne in that it provides a potential breakout path from the
+hotCNO cycles via “Ne(a.,p). Measuring B, and B, for states above the 8.14 MeV a-threshold
+would greatly reduce uncertainties in this reaction rate. It also is important in understanding
+the production of “Na in novae, which depends sensitively on the “Na(p,y) sate and may
+produce an astronomically observable 1.275 MeV y-ray line. This reaction rate would be
+understood much better by knowing proton branching ratios for states from the 5.50 MeV
+threshold up to the recently discovered E,=6.051 MeV state [Caggiano, Bradfield-Smith et al.
+2002]. A measurement of branching ratios in ~Mg was already attempted with YLSA using the
+*C(°O,°He) reaction that had previously allowed the discovery of many new states above the
+a-threshold [Chen 1999; Chen, Lewis et al. 2001]. That reaction, however, proved to be too
+forward focused kinematically for efficiently detecting decay particles with YLSA. This might
+be explored again when additional detectors augment YLSA as descnbed below. Alternate
+paths into “Mg, such as two-neutron pickup reactions on “Mg might be explored as
+possibilities (Bateman, Abe et al. 2001; Parikh, Caggiano et al. 2002] for branching ratio
+
+78
+
+
+measurements. However, direct resonance strength measurements have just been performed at
+
+TRIUMF" by the DRAGON collaboration {Bishop, Azuma et al. 2003].
+
+YLSA will be augmented with a pair of 16x16 position-sensitive single-sided silicon strip
+detectors (PSSSD) placed at or near 0,,,=90°. It was never feasible to place YLSA in the
+forward hemisphere, but the PSSSD’s will add some detection efficiency at more forward
+angles. They will add sensitivity to the angular distributions near 0,,,=90°, with the 256 pixels
+providing well defined bins in 0,4, and useful constraints on the angular fits. The PSSSD’s
+
+should also provide excellent energy resolution.
+
+It has been shown that large area silicon detectors, usually used with low intensity radioactive
+beams, are also useful when used in relatively high-intensity stable beam experiments. YLSA
+and similar arrays should prove useful instruments for exploring charged particle branching
+
+ratios for the next several years at WNSL.
+
+Recently, the F('He,t) experiment has been repeated with four of the detectors “stacked” so
+that the two rear detectors could veto any energetic particles that punch through the two front
+detectors. Analysis of this data by others is still in progress, so it is as yet unknown whether
+
+this is useful information to have.
+
+1 Canada's National Laboratory for Particle and Nuclear Physics. See http://www.trumfca/
+79
+
+
+Appendix A: Monte Carlo Algorithm for Determining
+Efficiency
+
+1. Define beam energy and species, target composition and thickness, and the reaction
+product to be detected in the spectrograph. Also define decay particle, resonance
+populated and excitation energy in final nucleus. Finally, define at what angle the
+
+spectrograph is sitting and what acceptance its aperture is opened up to.
+Pp grap g P p P Pp
+
+ho
+
+Randomly pick a distance through the target at which the reaction takes place.
+Calculate the beam energy loss up to this point.
+
+3. Randomly pick a direction in entering the spectrograph aperture for the projectile (the
+*HD, isotropically in the lab frame.
+
+4. Perform the relativistic kinematics calculations that populate your state of interest with
+the projectile going in your selected direction. Also calculate the trajectory of the
+
+residual excited nucleus.
+
+5. Isotropically and randomly pick a direction in the CM frame of the residual nucleus for
+the decay product to fly out. Boost this momentum vector to the lab frame, and
+
+propagate it out of the target calculating energy loss.
+
+6. Determine if the trajectory of the decay product will intersect with YLSA. Determine
+
+it’s energy loss in the backplane dead layer (assumed to be 0.2 Jam).
+
+7. If the decay product intercepts a strip in the detector, and leaves any energy in the
+
+strip, consider it a hit.
+
+8. Keep track, by segment number and strip number, of total simulated events where the
+projectile makes it into the spectrograph, and the decay product deposits energy in a
+
+strip.
+
+80
+
+
+81
+
+
+Appendix B: Mathematica fitting example: W(@) for Ia/I of
+E.=4.600 MeV
+
+Wiis
+Funetion[{J, 1, p},
+
+cl 12
+> ferezactie, (MeJ4+ Lp] « Y Abs(ClebschGordan[({1/2, m}, {1, M-m}, {J, M}] « SphericalBarmonicy,1, M-m, theta, oa)
+Meas ma-1/2
+
+5/2+ state in 19Ne, no M=5/2 allowed due to assumption it's suppression.
+
+dist = Collect(Simplify[W(5/2, 3, {0,1/2-pl, pl, pl, 1/2- pl, 0}], 0s theta], pl]
+3 (19 - 4Cos[2 theta] - 15 Cos[4 theta] ) 3pl (22 + 56Cos[2 theta] + 50 Cos|[4 theta] }
++ 7
+
+256x 2567
+sum := Integrate[2 Pi dist Sin[{theta], {theta, 0, Pi}]
+normDist = areasAx dist /. Solve[A«x sum =-- 1, Aj [[1]]
+
+area | 3 (19 - 4Cos[2 theta} - 15 Cos[4 theta]) 3pl (22 + 56Cos[2 theta] + 50 Cos{4 thetaJ} ,
+2567 * 2567 }
+distSum = Integrate[2 Pi normDist Sin[{ theta] , {theta, 0, Pi}]
+
+area
+
+SetDirectory["D:\Ne19\July20~1\analysis\alpha0"]
+
+D: \Nel9\July20~1\analysis\alpha0
+
+dataTable = Import["4600.csv"]
+
+{( 165.12, 0.0147836, 0.00391632), (156.963, 0.0153095, 0.00243057), (150.882, 0.0235768, 0.00364063}, (142.373, 0.0161131, 0.00288579} }
+angles = Transpose[dataTable] [[{1]] «Pi/180
+
+{2.88189, 2.77443, 2.63339, 2.48488}
+
+anglesDeg = Transpose[dataTable] [ [1] ]
+
+{165.12, 158.963, 150.882, 142.373}
+
+dndW = Transpose[dataTable] [ [2] ]
+
+{0.0147836, 0.0153095, 0.0235768, 0.0161131}
+
+GataToFit = Transpose[ {angles, dndW}]
+
+{{2.88189, 0.0147836}, {2.77443, 0.0153095}, (2.63339, 0.0235768}, {2.48488, 0.0161131}}
+errors= Transpose[dataTable] [ [3] ]
+
+{0.00391632, 0.00243057, 0.00384083, 0.00288579}
+
+weights = errors*-1
+
+{255.342, 411.427, 260.361, 346.525}
+
+Remove [NonlinearRegress]
+
+<< Statistics NonlinearFit-
+
+resultsTable = NonlinearRegress[dataToFit, normPist, {theta}, {{area, 0, 1), {pl, 0, 1/2)})}, Weights ~ weights]
+
+
+{BestFitParameters a {area 0.167223, pi-+ 0.174667},
+
+Estimate Asymptotic SE ci
+ParameaterCiITable— area 9.167223 0,0292374 (0.0414245, 9.293071},
+ol 0.174667 6.0897032 {-9.172571, 0.521965}
+DE Sumefsq MeanSq
+Model 2 9.375715 0.15785e
+EstimatedVariance-~ 0.00560856, ANOVATable-~ Error 2 6.022171 0. 00560856,
+Uncorrected Total 4 0.386932
+Corrected Total 3 ).01459481
+Curvature
+cpt tne . . 1. -~O.718316) on om Max Intrinsic 2.10048> 19-45
+AsymptoticCorralationMatrix — ( o.tisare i. }. FitCurvatureTable — Max Parameter-Effects 10.879 }
+95. & Confidence Region 0.229416
+citable = ParameterCiITable/. resultsTable
+Estimate Asymptotic SE CI
+area 0.167223 0.0292374 £0.0414245, 0.293021}
+pl ‘0.174667 0.0807032 (-0.172571, 0.521905}
+
+rules= Statistics Common RegressionCommon BestFitParameters /. resultsTable|[ [1] ]
+farea » 0.167223, pl > 0.174667}
+
+fFinalDist= normDist/. rules
+
+0.000623774 (22.8427+ 5.78134 Cos[2 theta] - 6.26666 Cos[4 theta] )
+Remove [ ErrorListPlot}
+
+<< Graphics Graphics ~
+
+plotData := Transpose[{angles, dndW, errors} ]
+
+Gl := ErrorlistPlot{plotData, Frame~ True, GridLines + Autamatic, AxesLabel + ("oe [radians]", "dn/de [camts/sr}"}]
+
+g2:= Plot[finalDist, {theta, Pi/2, Pi), Frama- True, GridLines + Automatic, AxvesLabel + ("eo [radiangs]", *dn/da [counts/sr}"}]
+
+Show[gl, g2, PlotRange~ {0, 0.03}]
+
+dn/d2 [counts /sr]
+
+cp
+du
+
+c>
+
+0.025 |
+
+0.02 |
+
+0.015 | oie t
+
+0.01 | x
+
+0.005
+
+1.75 2 2.29 2.5 2.75 3
+- Graphics -
+chiSg = Sum[(((finalDist /. theta angles{[i]}) - dncdW{{i]]) /errers[(i}]) *2, {i, 1, Length{angles]}}
+
+3.19222
+83
+
+
+dof = Length[angles] -2
+2
+
+chiSq/ dof
+
+1.59611
+
+Since ‘distSum’ is completely independent of 'p1’, the only term in the error of the branching
+ratio is the error in ‘area’.
+
+84
+
+
+Bibliography
+
+Ahmad, Q. R., R. C. Allen, et al. (2001). "Measurement of the rate of v, rd->ptpte
+interactions produced by *B solar neutrinos at the Sudbury Neutrino Observatory."
+Physical Review Letters 87(7).
+
+Angulo, C., M. Amould, et al. (1999). "A compilation of charged-particle induced
+thermonuclear reaction rates." Nuclear Physics A 656(1): 3-183.
+
+Apell, H. J., W. Gemeinhardt, et al. (1975). "Anomalies in c-Scattering and (He,a) Reactions
+on “*Ca and Effect of Cluster Exchange." Nuclear Physics A 246(2): 477-489.
+
+Bardayan, D. W. (1999). "Explosive ’F(p,y)"*Ne burning through the 3” state in “Ne”. Doctor
+of Philosophy, Physics, Yale University, New Haven, CT.
+
+Bardayan, D. W., J. C. Batchelder, et al. (2002). "Strength of the “F(p,a)'°O resonance at
+E.,.= 330 keV." Physical Review Letters 89(26).
+
+Bardayan, D. W., J. C. Blackmon, et al. (2000). "Kinematically complete measurement of the
+'H(“F,p)"F excitation function for the astrophysically important 7.08-MeV state in
+Ne." Physical Review C 62(4): 2802.
+
+Bardayan, D. W., J. C. Blackmon, et al. (2001). "Destruction of "F via “F(p,a)”O burning
+through the E.,, =665 keV resonance." Physical Review C 63(065802).
+
+Bardayan, D. W., J. C. Blackmon, et al. (1999). “Observation of the astrophysically important
+3* state in Ne via elastic scattering of a radioactive 'F beam from 'H." Physical
+Review Letters 83(1): 45-48.
+
+Bardayan, D. W., J. C. Blackmon, et al. (2002). "Astrophysically important *°Si states studied
+with the *Si(p,t)*Si reaction." Physical Review C 65(3).
+
+Bateman, N., K. Abe, et al. (2001). "Measurement of the “Mg(p,t)"Mg reaction and
+implications for the *Na(p,y)"Mg stellar reaction rate." Physical Review C 63(3).
+
+Bishop, S., R. E. Azuma, et al. (2003). "The *Na(p,y)”Mg Reaction and Oxygen-Neon ~
+Novae." Physical Review Letters(accepted/in press).
+
+Blackmon, J. C., D. W. Bardayan, et al. (2001). "Determination of the “O@,p)"F.. reaction
+rate by measurement of the 'H('"F,a)“O cross section." Nuclear Physics A 688(1-2):
+142c-145c.
+
+Brad field-Smith, W. (1999). "Measurement of the *Ne(a,p)"'Na reaction rate: and ibs
+implications for Nuclear Astrophysics". Doctor of Philosophy, Physics and
+Astronomy, University of Edinburgh, Edinburgh, UK.
+
+Brad field-Smith, W., T. Davinson, et al. (1999). "Breakout from the hot CNO cycle via the
+'*Ne(a,p)"'Na reaction." Physical Review C 59(6): 3402-3409.
+
+Bradfield-Smith, W., T. Davinson, et al. (1999). "Investigation of (&,p) reactions using a
+radioactive beam." Nuclear Instruments & Methods in Physics Research Section A
+425(1-2): 1-7.
+
+85
+
+
+Bradfield-Smith, W., R. Lewis, et al. (2001). "On the behavior of ion implanted silicon stap
+detectors in high intensity low energy heavy ion beam experiments." Nuclear
+Instruments & Methods in Physics Research A(accepted for publication May 2001).
+
+Bradfield-Smith, W., R. Lewis, et al. (2002). "On the behavior of ion implanted silicon strip
+detectors in high intensity low energy heavy ion beam experiments." Nuclear
+Instruments & Methods in Physics Research A 481(1-3): 183-7.
+
+Brussard, P. J. and P. W. M. Glaudemans (1977). Shell-model applications in nuclear
+spectroscopy. Amsterdam, North-Holland Publishing Company.
+
+Caggiano, J. A., W. Bradfield-Smith, et al. (2002). "Excitation energies in “Mg from the
+>MioePHe,"He)*Mg reaction." Physical Review C 66(1).
+
+Caggiano, J. A., W. Bradfield-Smith, et al. (2002). "Identification of new states in “Si using the
+*SiHe,He)"Si reaction and consequences for the ”Al(p,y)"’Si reaction rate in
+explosive hydrogen burning environments." Physical Review C 65(5).
+
+Chandrasekhar, S. (1939). Introduction to the Study of Stellar Structure. Chicago, University of
+Chicago Press.
+
+Chen, A. A. (1999). "The Structure of “Mg and Its Implications for Explosive
+Nucleosynthesis”. Doctor of Philosophy, Physics, Yale University, New Haven, CT.
+
+Chen, A. A., R. Lewis, et al. (2001). "Structure of “Mg and its implications for explosive
+nucleosynthesis." Physical Review C 63(6): 5807.
+
+Clayton, D. and F. Hoyle (1974). "Gamma-Ray Lines from Novae." Astrophysical Journal 187:
+L101.
+
+Coc, A., M. Hemanz, et al. (2000). "Influence of new reaction rates on "°F production in
+novae." Astronomy and Astrophysics 357: 561.
+
+Coszach, R., M. Cogneau, et al. (1995). "A Direct Measurement of the “F(p,a)""O Reaction."
+Physics Letters B 353(2-3): 184-188.
+
+Davids, B., A. M. van den Berg, et al. (2003). "Decay branching ratio [,/T for the 4.033 MeV
+state in Ne and the rate of the °O(a,y)'"Ne in novae and accreting neutron stars."
+Physical Review C 67(012801): 4.
+
+Davidson, J. M. and M. L. Roush (1973). "Gamma Decay in Ne." Nuclear Physics A 213(2):
+332-340.
+
+Davinson, T., W. Bradfield-Smith, et al. (2000). "Louvain-Edinburgh Detector Array (LEDA):
+a silicon detector array for use with radioactive nuclear beams." Nuclear Instruments &
+Methods in Physics Research Section A 454(2-3): 350-358.
+
+Dearnaley, G. (1963). "Radiation Damage by Charged Particles in Silicon Junction Detectors.”
+IEEE Transactions on Nuclear Science NS~10(1): 106.
+
+Dzhamalov, P. O. and E. I. Dolinskii (1972). "Charged-Particle Stripping Reactions Resulting
+in Loosely Bound-States of Final Nuclei" Soviet Journal of Nuclear Physics 14(4): 423.
+
+Enge, H. A. (1979). General Specifications for a 92-cm Large-Solid-Angle Enge Split Pole
+Magnetic Spectrograph System. New Haven, CT, Wright Nuclear Structure
+Laboratory, Yale University: 4.
+
+Enge, H. A. (1979). "Magnetic Spectrographs for Nuclear-Reaction Studies." Nuclear
+Instruments & Methods 162(1-3): 161-180.
+
+Enge, H. A. (1979). memo with WNSL Enge specifications. D. A. Bromley. Cambridge, MA.
+
+Feldman, G. J. and R. D. Cousins (1998). "Unified approach to the classical statistical analysis
+of small signals." Physical Review D 57(7): 3873-89.
+
+86
+
+
+Ferguson, A. J. (1965). Angular correlation methods in gamma-ray spectroscopy. New York,
+Wiley.
+
+Fortune, H. T., J. N. Bishop, et al. (1979). "Parity of "F(5.10) and "Ne(5.09)." Physical Review
+C 19): 1147-1148.
+
+Fukuda, S., Y. Fukuda, et al. (2001). "Solar *B and hep neutrino measurements from 1258 days
+of Super-Kamiokande data." Physical Review Letters 86(25): 5651-5655.
+
+Garrett, J. D., R. Middleton, et al. (1970). "Hole States in “Ne.” Physical Review C 2(4): 1243-
+
+1254.
+Goldsmith, D. and N. Cohen (1991). Mysteries of the Milky Way. Chicago, IL, Contemporary
+Books, Inc.
+
+Graulich, J. S., F. Binon, et al. (1997). "The F(p,q) reaction and its astrophysical
+implications." Nuclear Physics A 626: 751-9.
+
+Graulich, J. S., S. Cherubini, et al. (2000). "7.07 MeV resonant state in "Ne reexamined
+through a new measurement of the '*F(p,a)O reaction and “F(p,p) scattering."
+Physical Review C 63(011302R).
+
+Hackman, G., S. M. Austin, et al. (2000). "Intermediate-energy Coulomb excitation of "Ne."
+Physical Review C 61(5).
+
+Hahn, R. L. (1967). “Angular Distributions of Recoil Nuclei from Reactions “C(He,a)"C and
+"C(He,d)"N." Nuclear Physics A A101(3): 545.
+
+Hernanz, M., J. José, et al. (1999). "Gamma-ray emission from novae related to positron
+annihilation: Constraints on its observability posed by new experimental nuclear data."
+Astrophysical Journal 526(2): L97-L100.
+
+Tiadis, C. (1997). “Proton single-particle reduced widths for unbound states." Nuclear Physics
+A 618(1-2): 166-175.
+
+Ilkadis, C., A. Champagne, et al. (2002). "The effects of thermonuclear reaction-rate variations
+on nova nucleosynthesis: A sensitivity study." Astrophysical Journal Supplement Series
+142(1): 105-137.
+
+Laird, A. M., S. Cherubini, et al. (2002). “Indirect study of the astrophysically relevent
+"O(a,y)Ne reaction through “H(‘Ne,"Ne)'H." Physical Review C 66(048801).
+
+Laird, A. M., A. N. Ostrowski, et al. (2001). "Hot CNO breakout: Status of the d(Ne-18,p)Ne-
+19*(alpha) O-15 reaction." Nuclear Physics A 688(1-2): 134c-137c.
+
+Lewis, R., J. A. Caggiano, et al. (2002). "Structure of "Ne from the (’°B,t) reaction". Fall
+Meeting of the Division of Nuclear Physics, East Lansing, MI, Bulletin of the
+American Physical Society 47: 68.
+
+Magnus, P. V. (1988). "The “O(a,y)”"Ne Reaction Rate and the cp Process". Doctor of
+Philosophy, Physics, Yale University, New Haven, CT.
+
+Magnus, P. V., M.S. Smith, et al. (1990). "Measurement of ’O(a,7)""Ne Resonance
+Strengths." Nuclear Physics A 506(2): 332-345.
+
+Magnus, P. V., M. S. Smith, et al. (1987). "Measurement of the "N(a,7)”F Resonances at
+En 936 keV and 542 keV." Nuclear Physics A 470(1): 206-212.
+
+Marschall, L. A. (1988). Why Stars Explode. ‘The Supemova Story. Princeton, NJ, Princeton
+University Press: 129.
+
+Matsuda, K., N. Nakanishi, et al. (1968). "Cross Sections of “C(He,p)'*N Reaction." Joumal
+of the Physical Society of Japan 25(5): 1207.
+
+Narsky, I. (2000). "Estimation of upper limits using a Poisson statistic." Nuclear Instruments
+& Methods in Physics Research Section A 450(2-3): 444-455.
+
+87
+
+
+Noé, J. W., D. P. Balamuth, et al. (1974). "Angular-Correlation Study of Proton Decay of “N
+States Below 11 MeV." Physical Review C 9(1): 132-148.
+
+Ortec Silicon Surface Barrier Radiation Detectors Instruction Manual. Oak Ridge, TN, EG&G
+Ortec: 27.
+
+Overley, J. C., P. D. Parker, et al. (1969). "Energy Calibration of Tandem Accelerators."
+Nuclear Instruments & Methods 68(1): 61.
+
+Parikh, A., J. A. Caggiano, et al. (2002). "Level Structure of “Mg from the “Mg(p,t) Reaction".
+Division of Nuclear Physics Fall Meeting, East Lansing, MI, Bulletin of the American
+Physical Society 47: 68.
+
+Particle Data Group (2002). "Review of Particle Physics." Physical Review D 66(010001).
+
+Pathna, R. K. (1996). Statistical Mechanics. Oxford, Butterworth-Heineman.
+
+Press, W. H. (1997). Understanding Data Better with Bayesian and Global Statistical Methods.
+Unsolved Problems in Astrophysics. J. N. Bahcall and J. P. Ostriker. Princeton, NJ,
+Princeton University Press: 49-60.
+
+Rehm, K. E. (2003). E-mail RE: Ne o-branching ratios. D. W. Visser.
+
+Rehm, K. E., K. Paul, et al. (1996). "Astrophysical reaction rate for the “F(p,a)"O reaction."
+Physical Review C 53(4): 1950-4.
+
+Rehm, K. E., A. H. Wuosmaa, et al. (2002). "The Branching Ratio I’,/T of the 4.033 MeV state
+in Ne". Fall Meeting of the Division of Nuclear Physics, East Lansing, MI, Bulletin
+of the American Physical Society 47: 67.
+
+Rolfs, C. E. and W. S. Rodney (1988). Cauldrons in the Cosmos. Chicago and London, The
+University of Chicago Press.
+
+Salpeter, E. E. (1954). "Electron screening and thermonuclear reactions." Australian Journal of
+Physics 7: 373.
+
+Satchler, G. R. (1980). Introduction to nuclear reactions. New York, J. Wiley.
+
+Schlegel, W., D. Schmitt, et al. (1970). "Investigation of (He,p) Reaction on Ca Isotopes with
+A=42, 43, 44 and 48." Nuclear Physics A A153(2): 502.
+
+Spencer, J. E. and H. A. Enge (1967). "Split-Pole Magnetic Spectrograph for Precision Nuclear
+Spectroscopy." Nuclear Instruments & Methods 49(2): 181.
+
+Swartz, K. B., D. W. Visser, et al. (2001). "A Java-based data acquisition system for nuclear
+physics." Nuclear Instruments & Methods in Physics Research Section A 463(1-2):
+354-360.
+
+Tilley, D. R., H. R. Weller, et al. (1995). "Energy-Levels of Light-Nuclei A=18-19." Nuclear
+Physics A 595(1): 1-170.
+
+Utku, S., J. G. Ross, et al. (1998). "Breakout from the hot CNO cycle: The “F(p,y) vs. “F(p,a)
+branching ratio." Physical Review C 57(5): 2731-2739; Physical Review C 58: 1354e
+(1998).
+
+Wallace, R. K. and S. E. Woosley (1981). "Explosive Hydrogen Buming." Astrophysical
+Journal Supplement Series 45(2): 389-420.
+
+Wiescher, M., J. Gdrres, et al. (1999). "Break-out reactions from the CNO cycles." J. Phys. G:
+Nucl. Part. Phys. 25: R133-R161.
+
+88
+
+
