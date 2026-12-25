@@ -634,7 +634,7 @@ to accurately model the observable properties of x-ray bursters, such as the obs
 
 16
 
-Reproduced with permission of the copyright owner. Further reproduction prohibited without permission.
+
 as a function of time. The risetime and peak luminosity of the light curve are dependent on
 the energy generation in the x-ray burster, which is dependent in large part on nuclear
 reactions. Energy generation is limited to approximately 10'* erg-g':s* in the CNO cycles by
